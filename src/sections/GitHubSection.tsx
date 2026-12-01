@@ -47,6 +47,19 @@ export function GitHubSection({ data }: { data: GitHubDashboardData }) {
   const { profile, repos, recentEvents, source } = data;
   const [avatarError, setAvatarError] = useState(false);
   const joinedYear = new Date(profile.createdAt).getUTCFullYear();
+  const languageCount = new Set(repos.map((repo) => repo.language).filter(Boolean)).size;
+  // Only surface social counts once they say something; otherwise show neutral facts.
+  const stats =
+    profile.followers > 0
+      ? [
+          { label: "Repos", value: profile.publicRepos },
+          { label: "Followers", value: profile.followers },
+          { label: "Following", value: profile.following },
+        ]
+      : [
+          { label: "Repos", value: profile.publicRepos },
+          { label: "Languages", value: languageCount },
+        ];
 
   return (
     <section
@@ -102,31 +115,22 @@ export function GitHubSection({ data }: { data: GitHubDashboardData }) {
                 </div>
               </div>
 
-              <div className="mt-6 grid grid-cols-3 gap-2.5 text-center">
-                <div className="rounded-2xl border border-white/[0.07] bg-white/[0.02] px-2 py-3">
-                  <p className="font-display text-xl font-bold text-white">
-                    {profile.publicRepos}
-                  </p>
-                  <p className="mt-0.5 font-mono text-[10px] uppercase tracking-wider text-slate-400">
-                    Repos
-                  </p>
-                </div>
-                <div className="rounded-2xl border border-white/[0.07] bg-white/[0.02] px-2 py-3">
-                  <p className="font-display text-xl font-bold text-white">
-                    {profile.followers}
-                  </p>
-                  <p className="mt-0.5 font-mono text-[10px] uppercase tracking-wider text-slate-400">
-                    Followers
-                  </p>
-                </div>
-                <div className="rounded-2xl border border-white/[0.07] bg-white/[0.02] px-2 py-3">
-                  <p className="font-display text-xl font-bold text-white">
-                    {profile.following}
-                  </p>
-                  <p className="mt-0.5 font-mono text-[10px] uppercase tracking-wider text-slate-400">
-                    Following
-                  </p>
-                </div>
+              <div
+                className={`mt-6 grid gap-2.5 text-center ${
+                  stats.length === 3 ? "grid-cols-3" : "grid-cols-2"
+                }`}
+              >
+                {stats.map((stat) => (
+                  <div
+                    key={stat.label}
+                    className="rounded-2xl border border-white/[0.07] bg-white/[0.02] px-2 py-3"
+                  >
+                    <p className="font-display text-xl font-bold text-white">{stat.value}</p>
+                    <p className="mt-0.5 font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                      {stat.label}
+                    </p>
+                  </div>
+                ))}
               </div>
 
               {/* Honest recent public activity */}
@@ -236,14 +240,18 @@ export function GitHubSection({ data }: { data: GitHubDashboardData }) {
                             <span className={`h-2 w-2 rounded-full ${langDot}`} />
                             {repo.language ?? "Config / Markdown"}
                           </span>
-                          <span className="inline-flex items-center gap-1">
-                            <Star className="h-3 w-3 text-slate-500" />
-                            {repo.stars}
-                          </span>
-                          <span className="inline-flex items-center gap-1">
-                            <GitFork className="h-3 w-3 text-slate-500" />
-                            {repo.forks}
-                          </span>
+                          {repo.stars > 0 ? (
+                            <span className="inline-flex items-center gap-1">
+                              <Star className="h-3 w-3 text-slate-500" />
+                              {repo.stars}
+                            </span>
+                          ) : null}
+                          {repo.forks > 0 ? (
+                            <span className="inline-flex items-center gap-1">
+                              <GitFork className="h-3 w-3 text-slate-500" />
+                              {repo.forks}
+                            </span>
+                          ) : null}
                         </div>
                         <span>Updated {formatShortDate(repo.updatedAt)}</span>
                       </div>

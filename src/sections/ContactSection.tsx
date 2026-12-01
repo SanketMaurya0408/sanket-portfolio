@@ -78,6 +78,7 @@ export function ContactSection() {
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    const honeypot = String(new FormData(e.currentTarget).get("website") ?? "");
     const validationErrors = validateForm(values);
     setErrors(validationErrors);
 
@@ -91,7 +92,7 @@ export function ContactSection() {
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(values),
+        body: JSON.stringify({ ...values, website: honeypot }),
       });
 
       const payload = (await response.json()) as {
@@ -113,7 +114,7 @@ export function ContactSection() {
       if (payload.delivered) {
         setSubmission({
           status: "sent_via_service",
-          summary: "Your message was delivered successfully via the configured email service.",
+          summary: "Thanks! Your message was sent. I'll reply to the email address you provided.",
         });
         setValues(INITIAL_VALUES);
         return;
@@ -131,7 +132,7 @@ export function ContactSection() {
     } catch {
       setSubmission({
         status: "error",
-        message: "Unable to reach the validation endpoint right now. Please email directly.",
+        message: "Unable to send right now. Please email me directly.",
       });
     }
   };
@@ -144,7 +145,7 @@ export function ContactSection() {
       <SectionHeading
         eyebrow="Contact"
         title="Let's connect on AI, full-stack systems, or opportunities."
-        description="Reach out directly via email, GitHub, or LinkedIn, or validate your message below to compose a pre-filled inquiry."
+        description="Reach out directly via email, GitHub, or LinkedIn, or send me a message using the form below."
       />
 
       <div className="mt-12 grid gap-8 lg:grid-cols-12">
@@ -259,6 +260,17 @@ export function ContactSection() {
         <Reveal delay={0.06} className="min-w-0 lg:col-span-7">
           <SpotlightCard accent="violet" className="min-w-0 overflow-hidden rounded-3xl p-5 sm:p-8">
             <form onSubmit={handleSubmit} noValidate>
+              {/* Honeypot field: hidden from people, filled in by simple spam bots. */}
+              <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+                <label htmlFor="contact-website">Website</label>
+                <input
+                  id="contact-website"
+                  name="website"
+                  type="text"
+                  tabIndex={-1}
+                  autoComplete="off"
+                />
+              </div>
               <div className="grid gap-5 sm:grid-cols-2">
                 <div>
                   <label
@@ -408,13 +420,11 @@ export function ContactSection() {
                   className="inline-flex items-center gap-2 rounded-xl border border-blue-400/35 bg-gradient-to-r from-blue-600 to-violet-600 px-6 py-3 text-sm font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_12px_30px_-10px_rgba(59,130,246,0.5)] transition-all hover:brightness-110 disabled:opacity-60 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
                 >
                   <Send className="h-4 w-4" />
-                  {submission.status === "submitting"
-                    ? "Validating..."
-                    : "Validate & Compose Message"}
+                  {submission.status === "submitting" ? "Sending..." : "Send Message"}
                 </motion.button>
 
                 <span className="font-mono text-[11px] text-slate-400">
-                  Validates locally unless mail API is configured
+                  Sent directly, or opens in your email app as a fallback
                 </span>
               </div>
 
@@ -438,10 +448,10 @@ export function ContactSection() {
                 >
                   <p className="flex items-center gap-2 font-semibold text-blue-300">
                     <Info className="h-4 w-4 shrink-0" />
-                    Form validated — no automated email delivery service is configured yet.
+                    Your message is ready — one last step to send it.
                   </p>
                   <p className="mt-1.5 text-xs text-slate-300">
-                    To avoid pretending a message was sent, nothing was transmitted in the background. Send your validated message directly using your email app or copy it below:
+                    Direct sending isn&apos;t switched on for this site yet, so nothing was transmitted. Open your email app with the message pre-filled, or copy it below:
                   </p>
                   <div className="mt-3.5 flex flex-wrap gap-2.5">
                     <a

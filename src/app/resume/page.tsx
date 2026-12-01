@@ -103,7 +103,7 @@ export default function ResumePage() {
               {EDUCATION.degree} — {EDUCATION.field}
             </p>
             <p className="mt-1 text-sm text-slate-300 print:text-slate-700">
-              {EDUCATION.institution}
+              {EDUCATION.institution} · {EDUCATION.status}
             </p>
           </div>
         </section>

@@ -68,7 +68,7 @@ export const NAV_ITEMS = [
 ] as const;
 
 export const ABOUT_NARRATIVE = [
-  "I am a computer science graduate specializing in Machine Learning with a strong focus on building practical AI software and modern full-stack applications.",
+  "I am a final-year computer science student specializing in Machine Learning with a strong focus on building practical AI software and modern full-stack applications.",
   "My work centers on taking intelligent ideas from model logic and local LLM orchestration all the way to clean, responsive user interfaces. Whether designing a privacy-conscious voice assistant or building content recommendation engines, I care deeply about clarity, system reliability, and real-world utility.",
 ] as const;
 
@@ -139,7 +139,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       { name: "React", status: "Applied", note: "Component-driven interactive web interfaces" },
       { name: "Next.js", status: "Applied", note: "App Router architecture, SEO, and SSR/SSG" },
       { name: "Streamlit", status: "Applied", note: "Rapid interactive ML data applications" },
-      { name: "FastAPI", status: "Learning", note: "High-performance typed Python API services" },
+      { name: "FastAPI", status: "Applied", note: "High-performance typed Python API services" },
       { name: "Android Development", status: "Learning", note: "Native mobile application architecture" },
       { name: "Jetpack Compose", status: "Learning", note: "Declarative UI toolkit for Android" },
     ],
@@ -229,6 +229,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
 
 export const EDUCATION = {
   degree: "Bachelor of Technology (B.Tech)",
+  status: "Final year",
   field: "Computer Science / Machine Learning specialization",
   institution: "Shobhit University, Meerut",
   location: "Meerut, Uttar Pradesh, India",

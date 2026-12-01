@@ -40,18 +40,29 @@ export interface GitHubDashboardData {
 // Used only as fallback when live API requests are offline or rate-limited.
 const VERIFIED_SNAPSHOT: GitHubDashboardData = {
   source: "snapshot",
-  fetchedAt: "2026-11-30T00:00:00Z",
+  fetchedAt: "2026-12-01T00:00:00Z",
   profile: {
     login: "SanketMaurya0408",
     name: "Sanket Maurya",
     htmlUrl: "https://github.com/SanketMaurya0408",
     avatarUrl: "https://avatars.githubusercontent.com/u/145918942?v=4",
-    publicRepos: 3,
+    publicRepos: 4,
     followers: 0,
     following: 1,
     createdAt: "2023-09-24T14:59:14Z",
   },
   repos: [
+    {
+      name: "sanket-portfolio",
+      description: "Personal developer portfolio built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.",
+      htmlUrl: "https://github.com/SanketMaurya0408/sanket-portfolio",
+      homepage: null,
+      language: "TypeScript",
+      stars: 0,
+      forks: 0,
+      updatedAt: "2026-12-01T00:00:00Z",
+      topics: [],
+    },
     {
       name: "cinematch-movie-recommender",
       description: "Movie and TV series recommendation platform using TF-IDF & cosine similarity.",
@@ -94,6 +105,17 @@ const VERIFIED_SNAPSHOT: GitHubDashboardData = {
       createdAt: "2026-11-27T12:59:52Z",
     },
   ],
+};
+
+// Used only when a repository has no description set on GitHub itself.
+// Setting a description on the repo page on GitHub takes priority over these.
+const DESCRIPTION_FALLBACKS: Record<string, string> = {
+  "cinematch-movie-recommender":
+    "Movie and TV series recommendation platform using TF-IDF & cosine similarity.",
+  "friday-ai":
+    "Personal AI desktop assistant inspired by JARVIS with voice & local AI workflows.",
+  "sanket-portfolio":
+    "Personal developer portfolio built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.",
 };
 
 interface RawGitHubUser {
@@ -179,7 +201,7 @@ export async function fetchGitHubDashboardData(): Promise<GitHubDashboardData> {
         .filter((repo) => !repo.fork)
         .map((repo) => ({
           name: repo.name,
-          description: repo.description,
+          description: repo.description ?? DESCRIPTION_FALLBACKS[repo.name] ?? null,
           htmlUrl: repo.html_url,
           homepage: repo.homepage,
           language: repo.language,

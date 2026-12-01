@@ -18,6 +18,7 @@ import {
 } from "lucide-react";
 import { FEATURED_PROJECTS, PROFILE } from "@/data/portfolio";
 import { SpotlightCard } from "@/components/SpotlightCard";
+import { VoiceWave } from "@/components/VoiceWave";
 
 export function HeroSection() {
   const [spotlightIndex, setSpotlightIndex] = useState(0);
@@ -169,9 +170,25 @@ export function HeroSection() {
           initial={{ opacity: 0, y: 22, scale: 0.98 }}
           animate={{ opacity: 1, y: 0, scale: 1 }}
           transition={{ duration: 0.6, delay: 0.18, ease: [0.22, 1, 0.36, 1] }}
-          className="min-w-0 lg:col-span-5"
+          className="relative isolate min-w-0 lg:col-span-5"
         >
+          {/* Soft colour bloom behind the card */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -inset-6 -z-10 rounded-[2.5rem] bg-gradient-to-br from-blue-500/20 via-transparent to-violet-500/20 blur-2xl"
+          />
           <SpotlightCard className="rounded-3xl p-4 sm:p-5">
+            <div className="mb-3 flex items-center justify-between gap-3">
+              <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/25 bg-emerald-500/10 px-2.5 py-1 font-mono text-[10px] text-emerald-300">
+                <span className="relative flex h-1.5 w-1.5">
+                  <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400/70 motion-reduce:animate-none" />
+                  <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400" />
+                </span>
+                Open to AI &amp; full-stack roles
+              </span>
+              <VoiceWave />
+            </div>
+
             <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#080b13]">
               <Image
                 src="/images/profile-placeholder.svg"

@@ -65,7 +65,7 @@ addText("LinkedIn: linkedin.com/in/sanket-maurya-9817a8342", {
 // Summary
 addHeading("Profile Summary");
 addParagraph(
-  "Computer Science graduate specializing in Machine Learning, focused on building intelligent applications, AI-powered experiences, and modern full-stack software solutions. Core interests span Artificial Intelligence, Machine Learning, Full-Stack Development, Python Development, Intelligent Automation, and Android Development."
+  "Final-year Computer Science student specializing in Machine Learning, focused on building intelligent applications, AI-powered experiences, and modern full-stack software solutions. Core interests span Artificial Intelligence, Machine Learning, Full-Stack Development, Python Development, Intelligent Automation, and Android Development."
 );
 
 // Education
@@ -76,7 +76,7 @@ addText("Bachelor of Technology (B.Tech) - Computer Science / Machine Learning s
   gap: 13,
   color: "0.08 0.10 0.14",
 });
-addText("Shobhit University, Meerut", {
+addText("Shobhit University, Meerut (Final year)", {
   font: "F1",
   size: 9.8,
   gap: 14,
@@ -87,7 +87,7 @@ addText("Shobhit University, Meerut", {
 addHeading("Technical Skills");
 addParagraph("Programming: Python, JavaScript, TypeScript, Kotlin (Learning)");
 addParagraph("AI & Machine Learning: Machine Learning, NLP, Scikit-learn, TF-IDF, Cosine Similarity, Ollama, Local LLM Integration");
-addParagraph("Development: React, Next.js, Streamlit, FastAPI (Learning), Android Development (Learning), Jetpack Compose (Learning)");
+addParagraph("Development: React, Next.js, Streamlit, FastAPI, Android Development (Learning), Jetpack Compose (Learning)");
 addParagraph("Tools: Git, GitHub, VS Code, Google Antigravity");
 
 // Projects

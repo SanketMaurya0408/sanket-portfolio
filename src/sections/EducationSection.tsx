@@ -33,6 +33,9 @@ export function EducationSection() {
                 </p>
                 <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-300">
                   <span className="font-medium text-white">{EDUCATION.institution}</span>
+                  <span className="rounded-full border border-blue-400/30 bg-blue-500/10 px-2.5 py-0.5 font-mono text-[11px] text-blue-300">
+                    {EDUCATION.status}
+                  </span>
                   <span className="inline-flex items-center gap-1.5 text-[#99a5bd]">
                     <MapPin className="h-3.5 w-3.5 text-violet-400" />
                     {EDUCATION.location}

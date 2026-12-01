@@ -12,5 +12,10 @@ export function getSiteUrl(): string {
   if (process.env.VERCEL_URL) {
     return `https://${process.env.VERCEL_URL}`;
   }
+  if (process.env.NODE_ENV === "production") {
+    console.warn(
+      "[site] NEXT_PUBLIC_SITE_URL is not set; canonical, sitemap and Open Graph URLs will point to http://localhost:3000."
+    );
+  }
   return "http://localhost:3000";
 }
