@@ -83,7 +83,7 @@ export function Footer() {
         </div>
 
         <div className="mt-8 flex flex-col justify-between gap-2 border-t border-white/[0.06] pt-6 text-xs text-slate-500 sm:flex-row sm:items-center">
-          <p suppressHydrationWarning>&copy; {new Date().getFullYear()} {PROFILE.name}. All rights reserved.</p>
+          <p suppressHydrationWarning>&copy; {new Date().getUTCFullYear()} {PROFILE.name}. All rights reserved.</p>
           <p className="font-mono">Next.js &middot; TypeScript &middot; Tailwind CSS &middot; Framer Motion</p>
         </div>
       </div>

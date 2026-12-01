@@ -32,6 +32,7 @@ function formatShortDate(iso: string): string {
     month: "short",
     day: "numeric",
     year: "numeric",
+    timeZone: "UTC",
   }).format(date);
 }
 
@@ -45,7 +46,7 @@ function formatEventLabel(type: string): string {
 export function GitHubSection({ data }: { data: GitHubDashboardData }) {
   const { profile, repos, recentEvents, source } = data;
   const [avatarError, setAvatarError] = useState(false);
-  const joinedYear = new Date(profile.createdAt).getFullYear();
+  const joinedYear = new Date(profile.createdAt).getUTCFullYear();
 
   return (
     <section
