@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" fill="none">
+  <defs>
+    <linearGradient id="fridayBg" x1="0" y1="0" x2="640" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D18" />
+      <stop offset="100%" stop-color="#0E1528" />
+    </linearGradient>
+    <radialGradient id="fridayGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 120) scale(240 120)">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="640" height="240" rx="18" fill="url(#fridayBg)" />
+  <rect width="640" height="240" rx="18" fill="url(#fridayGlow)" />
+  <rect x="24" y="24" width="592" height="192" rx="14" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+  <!-- Subtle voice waveform bars -->
+  <g stroke="#60A5FA" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <line x1="88" y1="108" x2="88" y2="132" />
+    <line x1="100" y1="96" x2="100" y2="144" />
+    <line x1="112" y1="84" x2="112" y2="156" />
+    <line x1="124" y1="100" x2="124" y2="140" />
+    <line x1="136" y1="112" x2="136" y2="128" />
+  </g>
+
+  <!-- Central orchestrator node -->
+  <circle cx="320" cy="120" r="46" fill="#0B1222" stroke="#3B82F6" stroke-opacity="0.55" stroke-width="1.5" />
+  <circle cx="320" cy="120" r="62" stroke="#8B5CF6" stroke-opacity="0.25" stroke-dasharray="4 6" />
+  <text x="320" y="116" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="12" font-weight="700">OLLAMA</text>
+  <text x="320" y="133" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="10">ORCHESTRATOR</text>
+
+  <!-- Connectors -->
+  <line x1="156" y1="120" x2="254" y2="120" stroke="#60A5FA" stroke-opacity="0.4" stroke-dasharray="3 4" />
+  <line x1="386" y1="120" x2="472" y2="120" stroke="#A78BFA" stroke-opacity="0.4" stroke-dasharray="3 4" />
+
+  <!-- Right local modules -->
+  <rect x="476" y="74" width="118" height="38" rx="10" fill="#10172A" stroke="#FFFFFF" stroke-opacity="0.12" />
+  <text x="535" y="97" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10">LOCAL MEMORY</text>
+
+  <rect x="476" y="128" width="118" height="38" rx="10" fill="#10172A" stroke="#FFFFFF" stroke-opacity="0.12" />
+  <text x="535" y="151" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10">OS AUTOMATION</text>
+
+  <text x="112" y="184" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="10">WAKE-WORD &amp; VOICE</text>
+</svg>

@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 3457 >>
+stream
+BT /F2 20 Tf 0.06 0.08 0.12 rg 52 752 Td (SANKET MAURYA) Tj ET
+BT /F2 11 Tf 0.18 0.38 0.80 rg 52 732 Td (AI Engineer & Full-Stack Developer  |  India) Tj ET
+BT /F1 9.5 Tf 0.28 0.32 0.38 rg 52 717 Td (Email: sanketms1303@gmail.com   |   GitHub: github.com/SanketMaurya0408) Tj ET
+BT /F1 9.5 Tf 0.28 0.32 0.38 rg 52 704 Td (LinkedIn: linkedin.com/in/sanket-maurya-9817a8342) Tj ET
+BT /F2 10.5 Tf 0.15 0.35 0.78 rg 52 682 Td (PROFILE SUMMARY) Tj ET
+0.82 0.85 0.90 RG 0.6 w 52 677 m 560 677 l S
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 664 Td (Computer Science graduate specializing in Machine Learning, focused on building intelligent) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 650.5 Td (applications, AI-powered experiences, and modern full-stack software solutions. Core) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 637 Td (interests span Artificial Intelligence, Machine Learning, Full-Stack Development, Python) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 623.5 Td (Development, Intelligent Automation, and Android Development.) Tj ET
+BT /F2 10.5 Tf 0.15 0.35 0.78 rg 52 602 Td (EDUCATION) Tj ET
+0.82 0.85 0.90 RG 0.6 w 52 597 m 560 597 l S
+BT /F2 10.2 Tf 0.08 0.10 0.14 rg 52 584 Td (Bachelor of Technology \(B.Tech\) - Computer Science / Machine Learning specialization) Tj ET
+BT /F1 9.8 Tf 0.24 0.28 0.34 rg 52 571 Td (Shobhit University, Meerut) Tj ET
+BT /F2 10.5 Tf 0.15 0.35 0.78 rg 52 549 Td (TECHNICAL SKILLS) Tj ET
+0.82 0.85 0.90 RG 0.6 w 52 544 m 560 544 l S
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 531 Td (Programming: Python, JavaScript, TypeScript, Kotlin \(Learning\)) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 517.5 Td (AI & Machine Learning: Machine Learning, NLP, Scikit-learn, TF-IDF, Cosine Similarity,) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 504 Td (Ollama, Local LLM Integration) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 490.5 Td (Development: React, Next.js, Streamlit, FastAPI \(Learning\), Android Development \(Learning\),) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 477 Td (Jetpack Compose \(Learning\)) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 463.5 Td (Tools: Git, GitHub, VS Code, Google Antigravity) Tj ET
+BT /F2 10.5 Tf 0.15 0.35 0.78 rg 52 442 Td (FEATURED PROJECTS) Tj ET
+0.82 0.85 0.90 RG 0.6 w 52 437 m 560 437 l S
+BT /F2 10.2 Tf 0.08 0.10 0.14 rg 52 424 Td (MR. FRIDAY AI - Personal AI Desktop Assistant) Tj ET
+BT /F1 9 Tf 0.18 0.38 0.80 rg 52 411 Td (Repository: https://github.com/SanketMaurya0408/friday-ai) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 399 Td (A personal AI desktop assistant inspired by JARVIS featuring voice interaction, wake-word) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 385.5 Td (detection, local AI integration, Ollama integration, intelligent assistant orchestration,) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 372 Td (desktop automation, and privacy-focused local memory.) Tj ET
+BT /F2 10.2 Tf 0.08 0.10 0.14 rg 52 352.5 Td (CINEMATCH - Movie & TV Series Recommendation Platform) Tj ET
+BT /F1 9 Tf 0.18 0.38 0.80 rg 52 339.5 Td (Repository: https://github.com/SanketMaurya0408/cinematch-movie-recommender) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 327.5 Td (An intelligent movie and TV series recommendation platform built with Python, Streamlit,) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 314 Td (Scikit-learn, and Pandas. Implements TF-IDF vectorization, cosine similarity) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 300.5 Td (recommendations, title search, watchlist management, and interactive media details.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000003760 00000 n 
+0000003830 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3905
+%%EOF

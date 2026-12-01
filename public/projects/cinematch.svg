@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" fill="none">
+  <defs>
+    <linearGradient id="cineBg" x1="0" y1="0" x2="640" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B0917" />
+      <stop offset="100%" stop-color="#130E26" />
+    </linearGradient>
+    <radialGradient id="cineGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 120) scale(240 120)">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="640" height="240" rx="18" fill="url(#cineBg)" />
+  <rect width="640" height="240" rx="18" fill="url(#cineGlow)" />
+  <rect x="24" y="24" width="592" height="192" rx="14" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+  <!-- Stage cards -->
+  <rect x="48" y="84" width="120" height="72" rx="12" fill="#120F24" stroke="#FFFFFF" stroke-opacity="0.12" />
+  <text x="108" y="114" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10" font-weight="700">PANDAS</text>
+  <text x="108" y="132" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Metadata Prep</text>
+
+  <rect x="202" y="84" width="120" height="72" rx="12" fill="#120F24" stroke="#8B5CF6" stroke-opacity="0.45" />
+  <text x="262" y="114" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="700">TF-IDF</text>
+  <text x="262" y="132" text-anchor="middle" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="9.5">Vector Matrix</text>
+
+  <rect x="356" y="84" width="120" height="72" rx="12" fill="#120F24" stroke="#3B82F6" stroke-opacity="0.45" />
+  <text x="416" y="114" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="700">COSINE SIM</text>
+  <text x="416" y="132" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">Nearest Titles</text>
+
+  <rect x="510" y="70" width="84" height="44" rx="10" fill="#141129" stroke="#FFFFFF" stroke-opacity="0.12" />
+  <text x="552" y="96" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.5">SEARCH UI</text>
+
+  <rect x="510" y="126" width="84" height="44" rx="10" fill="#141129" stroke="#FFFFFF" stroke-opacity="0.12" />
+  <text x="552" y="152" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.5">WATCHLIST</text>
+
+  <line x1="168" y1="120" x2="202" y2="120" stroke="#A78BFA" stroke-opacity="0.5" />
+  <line x1="322" y1="120" x2="356" y2="120" stroke="#60A5FA" stroke-opacity="0.5" />
+  <line x1="476" y1="108" x2="510" y2="92" stroke="#94A3B8" stroke-opacity="0.4" />
+  <line x1="476" y1="132" x2="510" y2="148" stroke="#94A3B8" stroke-opacity="0.4" />
+</svg>

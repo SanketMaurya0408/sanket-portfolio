@@ -1,0 +1,201 @@
+export interface GitHubProfileSnapshot {
+  login: string;
+  name: string;
+  htmlUrl: string;
+  avatarUrl: string;
+  publicRepos: number;
+  followers: number;
+  following: number;
+  createdAt: string;
+}
+
+export interface GitHubRepoSummary {
+  name: string;
+  description: string | null;
+  htmlUrl: string;
+  homepage: string | null;
+  language: string | null;
+  stars: number;
+  forks: number;
+  updatedAt: string;
+  topics: string[];
+}
+
+export interface GitHubPublicEvent {
+  id: string;
+  type: string;
+  repoName: string;
+  createdAt: string;
+}
+
+export interface GitHubDashboardData {
+  source: "live" | "snapshot";
+  fetchedAt: string;
+  profile: GitHubProfileSnapshot;
+  repos: GitHubRepoSummary[];
+  recentEvents: GitHubPublicEvent[];
+}
+
+// Verified snapshot observed directly from GitHub REST API for SanketMaurya0408.
+// Used only as fallback when live API requests are offline or rate-limited.
+const VERIFIED_SNAPSHOT: GitHubDashboardData = {
+  source: "snapshot",
+  fetchedAt: "2026-11-30T00:00:00Z",
+  profile: {
+    login: "SanketMaurya0408",
+    name: "Sanket Maurya",
+    htmlUrl: "https://github.com/SanketMaurya0408",
+    avatarUrl: "https://avatars.githubusercontent.com/u/145918942?v=4",
+    publicRepos: 3,
+    followers: 0,
+    following: 1,
+    createdAt: "2023-09-24T14:59:14Z",
+  },
+  repos: [
+    {
+      name: "cinematch-movie-recommender",
+      description: "Movie and TV series recommendation platform using TF-IDF & cosine similarity.",
+      htmlUrl: "https://github.com/SanketMaurya0408/cinematch-movie-recommender",
+      homepage: null,
+      language: "HTML",
+      stars: 0,
+      forks: 0,
+      updatedAt: "2026-11-26T06:40:12Z",
+      topics: [],
+    },
+    {
+      name: "friday-ai",
+      description: "Personal AI desktop assistant inspired by JARVIS with voice & local AI workflows.",
+      htmlUrl: "https://github.com/SanketMaurya0408/friday-ai",
+      homepage: null,
+      language: "Python",
+      stars: 0,
+      forks: 0,
+      updatedAt: "2026-04-15T07:48:08Z",
+      topics: [],
+    },
+    {
+      name: "SanketMaurya0408",
+      description: "Config files for my GitHub profile.",
+      htmlUrl: "https://github.com/SanketMaurya0408/SanketMaurya0408",
+      homepage: "https://github.com/SanketMaurya0408",
+      language: null,
+      stars: 0,
+      forks: 0,
+      updatedAt: "2026-07-06T11:55:12Z",
+      topics: ["config", "github-config"],
+    },
+  ],
+  recentEvents: [
+    {
+      id: "snapshot-push-1",
+      type: "PushEvent",
+      repoName: "SanketMaurya0408/cinematch-movie-recommender",
+      createdAt: "2026-11-27T12:59:52Z",
+    },
+  ],
+};
+
+interface RawGitHubUser {
+  login: string;
+  name: string | null;
+  html_url: string;
+  avatar_url: string;
+  public_repos: number;
+  followers: number;
+  following: number;
+  created_at: string;
+}
+
+interface RawGitHubRepo {
+  name: string;
+  description: string | null;
+  html_url: string;
+  homepage: string | null;
+  language: string | null;
+  stargazers_count: number;
+  forks_count: number;
+  updated_at: string;
+  fork: boolean;
+  topics?: string[];
+}
+
+interface RawGitHubEvent {
+  id: string;
+  type: string;
+  repo?: { name?: string };
+  created_at: string;
+}
+
+export async function fetchGitHubDashboardData(): Promise<GitHubDashboardData> {
+  const token = process.env.GITHUB_TOKEN?.trim();
+  const headers: HeadersInit = {
+    Accept: "application/vnd.github+json",
+    "User-Agent": "SanketMauryaPortfolio/1.0",
+    ...(token ? { Authorization: `Bearer ${token}` } : {}),
+  };
+
+  try {
+    const [userRes, reposRes, eventsRes] = await Promise.all([
+      fetch("https://api.github.com/users/SanketMaurya0408", {
+        headers,
+        signal: AbortSignal.timeout(5000),
+        next: { revalidate: 3600 },
+      }),
+      fetch("https://api.github.com/users/SanketMaurya0408/repos?sort=updated&per_page=10", {
+        headers,
+        signal: AbortSignal.timeout(5000),
+        next: { revalidate: 3600 },
+      }),
+      fetch("https://api.github.com/users/SanketMaurya0408/events/public?per_page=8", {
+        headers,
+        signal: AbortSignal.timeout(5000),
+        next: { revalidate: 3600 },
+      }),
+    ]);
+
+    if (!userRes.ok || !reposRes.ok) {
+      return VERIFIED_SNAPSHOT;
+    }
+
+    const user = (await userRes.json()) as RawGitHubUser;
+    const repos = (await reposRes.json()) as RawGitHubRepo[];
+    const events = eventsRes.ok ? ((await eventsRes.json()) as RawGitHubEvent[]) : [];
+
+    return {
+      source: "live",
+      fetchedAt: new Date().toISOString(),
+      profile: {
+        login: user.login,
+        name: user.name ?? "Sanket Maurya",
+        htmlUrl: user.html_url,
+        avatarUrl: user.avatar_url,
+        publicRepos: user.public_repos,
+        followers: user.followers,
+        following: user.following,
+        createdAt: user.created_at,
+      },
+      repos: repos
+        .filter((repo) => !repo.fork)
+        .map((repo) => ({
+          name: repo.name,
+          description: repo.description,
+          htmlUrl: repo.html_url,
+          homepage: repo.homepage,
+          language: repo.language,
+          stars: repo.stargazers_count,
+          forks: repo.forks_count,
+          updatedAt: repo.updated_at,
+          topics: repo.topics ?? [],
+        })),
+      recentEvents: events.slice(0, 6).map((evt) => ({
+        id: evt.id,
+        type: evt.type,
+        repoName: evt.repo?.name ?? "SanketMaurya0408",
+        createdAt: evt.created_at,
+      })),
+    };
+  } catch {
+    return VERIFIED_SNAPSHOT;
+  }
+}
