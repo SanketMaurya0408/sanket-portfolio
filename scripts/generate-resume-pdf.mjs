@@ -106,7 +106,7 @@ addText("Repository: https://github.com/SanketMaurya0408/friday-ai", {
   color: "0.18 0.38 0.80",
 });
 addParagraph(
-  "A Windows-first personal AI desktop assistant inspired by JARVIS featuring real-time Gemini Live API voice conversations, wake-word and clap detection, planner/executor agent orchestration, Playwright browser control, OpenCV screen understanding, Windows desktop automation, and long-term JSON memory."
+  "A Windows-first personal AI desktop assistant inspired by JARVIS featuring real-time Gemini Live API voice conversations, double-clap wake, planner/executor agent orchestration, Playwright browser control, OpenCV screen understanding, Windows desktop automation, and long-term JSON memory."
 );
 
 y -= 6;

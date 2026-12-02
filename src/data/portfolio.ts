@@ -165,13 +165,13 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     tagline: "Personal AI Desktop Assistant",
     description: "A Windows-first personal AI voice assistant inspired by JARVIS.",
     architectureSummary:
-      "Built around a real-time bidirectional audio pipeline powered by the Google Gemini Live API (google-genai), paired with wake-word and clap detection, a task planner/executor agent, long-term JSON memory, Playwright browser automation, OpenCV screen understanding, and Windows desktop control.",
+      "Built around a real-time bidirectional audio pipeline powered by the Google Gemini Live API (google-genai), paired with double-clap wake and auto-mute, a task planner/executor agent, long-term JSON memory, Playwright browser automation, OpenCV screen understanding, and Windows desktop control.",
     previewImage: "/projects/mr-friday-ai.svg",
     category: "AI Systems & Automation",
     accent: "blue",
     features: [
       "Real-time voice conversations",
-      "Wake-word & clap detection",
+      "Double-clap wake & auto-mute",
       "Gemini Live API reasoning",
       "Planner & executor agent",
       "Browser automation (Playwright)",
@@ -187,7 +187,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
       "PyAutoGUI",
     ],
     pipeline: [
-      { label: "Wake Listener", detail: "Detects voice wake triggers and claps to activate hands-free listening" },
+      { label: "Clap Wake", detail: "Detects a double clap to wake the assistant from mute, then auto-mutes after silence" },
       { label: "Gemini Live", detail: "Streams real-time audio and tool calls via the google-genai Live API" },
       { label: "Agent Planner", detail: "Coordinates task queues, execution steps, and long-term JSON memory" },
       { label: "OS & Browser", detail: "Executes Windows desktop controls and Playwright web automation tasks" },
@@ -224,7 +224,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     ],
     repoUrl: "https://github.com/SanketMaurya0408/cinematch-movie-recommender",
     repoLabel: "SanketMaurya0408/cinematch-movie-recommender",
-    demoUrl: null,
+    demoUrl: "https://cinematch-movie-recommender-f9tyz3tpwyn9e7urghmapk.streamlit.app/",
     demoPlaceholderLabel: "Streamlit App · Run Locally via Repo",
   },
 ];
