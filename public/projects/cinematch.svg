@@ -14,26 +14,26 @@
   <rect x="24" y="24" width="592" height="192" rx="14" stroke="#FFFFFF" stroke-opacity="0.08" />
 
   <!-- Stage cards -->
-  <rect x="48" y="84" width="120" height="72" rx="12" fill="#120F24" stroke="#FFFFFF" stroke-opacity="0.12" />
-  <text x="108" y="114" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10" font-weight="700">PANDAS</text>
-  <text x="108" y="132" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Metadata Prep</text>
+  <rect x="46" y="84" width="120" height="72" rx="12" fill="#120F24" stroke="#FFFFFF" stroke-opacity="0.12" />
+  <text x="106" y="114" text-anchor="middle" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10" font-weight="700">TMDB 5000</text>
+  <text x="106" y="132" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9.5">Pandas Merge</text>
 
-  <rect x="202" y="84" width="120" height="72" rx="12" fill="#120F24" stroke="#8B5CF6" stroke-opacity="0.45" />
-  <text x="262" y="114" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="700">TF-IDF</text>
-  <text x="262" y="132" text-anchor="middle" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="9.5">Vector Matrix</text>
+  <rect x="200" y="84" width="120" height="72" rx="12" fill="#120F24" stroke="#8B5CF6" stroke-opacity="0.45" />
+  <text x="260" y="114" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="700">TF-IDF</text>
+  <text x="260" y="132" text-anchor="middle" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="9.5">Vector Matrix</text>
 
-  <rect x="356" y="84" width="120" height="72" rx="12" fill="#120F24" stroke="#3B82F6" stroke-opacity="0.45" />
-  <text x="416" y="114" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="700">COSINE SIM</text>
-  <text x="416" y="132" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">Nearest Titles</text>
+  <rect x="354" y="84" width="120" height="72" rx="12" fill="#120F24" stroke="#3B82F6" stroke-opacity="0.45" />
+  <text x="414" y="114" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="10" font-weight="700">COSINE SIM</text>
+  <text x="414" y="132" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="9.5">Match Ranking</text>
 
-  <rect x="510" y="70" width="84" height="44" rx="10" fill="#141129" stroke="#FFFFFF" stroke-opacity="0.12" />
-  <text x="552" y="96" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.5">SEARCH UI</text>
+  <rect x="506" y="70" width="90" height="44" rx="10" fill="#141129" stroke="#FFFFFF" stroke-opacity="0.12" />
+  <text x="551" y="96" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9">STREAMLIT UI</text>
 
-  <rect x="510" y="126" width="84" height="44" rx="10" fill="#141129" stroke="#FFFFFF" stroke-opacity="0.12" />
-  <text x="552" y="152" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.5">WATCHLIST</text>
+  <rect x="506" y="126" width="90" height="44" rx="10" fill="#141129" stroke="#FFFFFF" stroke-opacity="0.12" />
+  <text x="551" y="152" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9">POSTER CACHE</text>
 
-  <line x1="168" y1="120" x2="202" y2="120" stroke="#A78BFA" stroke-opacity="0.5" />
-  <line x1="322" y1="120" x2="356" y2="120" stroke="#60A5FA" stroke-opacity="0.5" />
-  <line x1="476" y1="108" x2="510" y2="92" stroke="#94A3B8" stroke-opacity="0.4" />
-  <line x1="476" y1="132" x2="510" y2="148" stroke="#94A3B8" stroke-opacity="0.4" />
+  <line x1="166" y1="120" x2="200" y2="120" stroke="#A78BFA" stroke-opacity="0.5" />
+  <line x1="320" y1="120" x2="354" y2="120" stroke="#60A5FA" stroke-opacity="0.5" />
+  <line x1="474" y1="108" x2="506" y2="92" stroke="#94A3B8" stroke-opacity="0.4" />
+  <line x1="474" y1="132" x2="506" y2="148" stroke="#94A3B8" stroke-opacity="0.4" />
 </svg>

@@ -86,8 +86,8 @@ addText("Shobhit University, Meerut (Final year)", {
 // Technical Skills
 addHeading("Technical Skills");
 addParagraph("Programming: Python, JavaScript, TypeScript, Kotlin (Learning)");
-addParagraph("AI & Machine Learning: Machine Learning, NLP, Scikit-learn, TF-IDF, Cosine Similarity, Ollama, Local LLM Integration");
-addParagraph("Development: React, Next.js, Streamlit, FastAPI, Android Development (Learning), Jetpack Compose (Learning)");
+addParagraph("AI & Machine Learning: Machine Learning, NLP, Scikit-learn, TF-IDF, Cosine Similarity, Google Gemini API, OpenCV");
+addParagraph("Development: React, Next.js, Streamlit, FastAPI, Playwright, Android Development (Learning), Jetpack Compose (Learning)");
 addParagraph("Tools: Git, GitHub, VS Code, Google Antigravity");
 
 // Projects
@@ -106,11 +106,11 @@ addText("Repository: https://github.com/SanketMaurya0408/friday-ai", {
   color: "0.18 0.38 0.80",
 });
 addParagraph(
-  "A personal AI desktop assistant inspired by JARVIS featuring voice interaction, wake-word detection, local AI integration, Ollama integration, intelligent assistant orchestration, desktop automation, and privacy-focused local memory."
+  "A Windows-first personal AI desktop assistant inspired by JARVIS featuring real-time Gemini Live API voice conversations, wake-word and clap detection, planner/executor agent orchestration, Playwright browser control, OpenCV screen understanding, Windows desktop automation, and long-term JSON memory."
 );
 
 y -= 6;
-addText("CINEMATCH - Movie & TV Series Recommendation Platform", {
+addText("CINEMATCH - Content-Based Movie Recommender", {
   font: "F2",
   size: 10.2,
   gap: 13,
@@ -123,7 +123,7 @@ addText("Repository: https://github.com/SanketMaurya0408/cinematch-movie-recomme
   color: "0.18 0.38 0.80",
 });
 addParagraph(
-  "An intelligent movie and TV series recommendation platform built with Python, Streamlit, Scikit-learn, and Pandas. Implements TF-IDF vectorization, cosine similarity recommendations, title search, watchlist management, and interactive media details."
+  "A content-based movie recommendation platform built on the TMDB 5000 dataset using Python, Streamlit, Scikit-learn, Pandas, and Pillow. Implements TF-IDF vectorization, cosine similarity match scoring, genre and popularity filtering, concurrent poster caching, and rich movie metadata cards."
 );
 
 const streamContent = lines.join("\n");

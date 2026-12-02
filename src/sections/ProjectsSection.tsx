@@ -53,7 +53,7 @@ export function ProjectsSection() {
       <SectionHeading
         eyebrow="Featured Projects"
         title="Applied AI & machine learning systems built from scratch."
-        description="Selected repositories highlighting local LLM orchestration, voice-driven desktop automation, and content-based recommendation pipelines."
+        description="Selected repositories highlighting real-time Gemini AI orchestration, desktop and browser automation, and content-based recommendation pipelines."
       />
 
       <div className="mt-12 grid gap-8 lg:grid-cols-2">
@@ -128,7 +128,7 @@ export function ProjectsSection() {
                             >
                               0{stageIdx + 1}
                             </span>
-                            <span className="mt-0.5 block truncate text-[11px] font-medium text-slate-200">
+                            <span className="mt-0.5 block text-[11px] font-medium leading-snug text-slate-200">
                               {stage.label}
                             </span>
                           </div>
@@ -199,7 +199,7 @@ export function ProjectsSection() {
                         </a>
                       ) : (
                         <span
-                          title="No public live web deployment URL is configured for this project"
+                          title="Run locally from the GitHub repository"
                           className="inline-flex items-center gap-1.5 rounded-xl border border-dashed border-white/15 bg-white/[0.015] px-3 py-2 font-mono text-[11px] text-slate-400"
                         >
                           <Lock className="h-3 w-3 text-slate-500" />

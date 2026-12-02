@@ -31,7 +31,7 @@ export function AboutSection() {
       <SectionHeading
         eyebrow="About Me"
         title="Engineering intelligent software from model to interface."
-        description="A final-year computer science student focused on turning machine learning and local AI capabilities into dependable, human-centered products."
+        description="Computer science undergraduate focused on turning machine learning models and agentic AI workflows into dependable, human-centered products."
       />
 
       <div className="mt-12 grid gap-6 lg:grid-cols-12">

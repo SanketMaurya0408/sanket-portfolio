@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 3469 >>
+<< /Length 3675 >>
 stream
 BT /F2 20 Tf 0.06 0.08 0.12 rg 52 752 Td (SANKET MAURYA) Tj ET
 BT /F2 11 Tf 0.18 0.38 0.80 rg 52 732 Td (AI Engineer & Full-Stack Developer  |  India) Tj ET
@@ -29,22 +29,24 @@ BT /F2 10.5 Tf 0.15 0.35 0.78 rg 52 549 Td (TECHNICAL SKILLS) Tj ET
 0.82 0.85 0.90 RG 0.6 w 52 544 m 560 544 l S
 BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 531 Td (Programming: Python, JavaScript, TypeScript, Kotlin \(Learning\)) Tj ET
 BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 517.5 Td (AI & Machine Learning: Machine Learning, NLP, Scikit-learn, TF-IDF, Cosine Similarity,) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 504 Td (Ollama, Local LLM Integration) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 490.5 Td (Development: React, Next.js, Streamlit, FastAPI, Android Development \(Learning\), Jetpack) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 477 Td (Compose \(Learning\)) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 504 Td (Google Gemini API, OpenCV) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 490.5 Td (Development: React, Next.js, Streamlit, FastAPI, Playwright, Android Development \(Learning\),) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 477 Td (Jetpack Compose \(Learning\)) Tj ET
 BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 463.5 Td (Tools: Git, GitHub, VS Code, Google Antigravity) Tj ET
 BT /F2 10.5 Tf 0.15 0.35 0.78 rg 52 442 Td (FEATURED PROJECTS) Tj ET
 0.82 0.85 0.90 RG 0.6 w 52 437 m 560 437 l S
 BT /F2 10.2 Tf 0.08 0.10 0.14 rg 52 424 Td (MR. FRIDAY AI - Personal AI Desktop Assistant) Tj ET
 BT /F1 9 Tf 0.18 0.38 0.80 rg 52 411 Td (Repository: https://github.com/SanketMaurya0408/friday-ai) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 399 Td (A personal AI desktop assistant inspired by JARVIS featuring voice interaction, wake-word) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 385.5 Td (detection, local AI integration, Ollama integration, intelligent assistant orchestration,) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 372 Td (desktop automation, and privacy-focused local memory.) Tj ET
-BT /F2 10.2 Tf 0.08 0.10 0.14 rg 52 352.5 Td (CINEMATCH - Movie & TV Series Recommendation Platform) Tj ET
-BT /F1 9 Tf 0.18 0.38 0.80 rg 52 339.5 Td (Repository: https://github.com/SanketMaurya0408/cinematch-movie-recommender) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 327.5 Td (An intelligent movie and TV series recommendation platform built with Python, Streamlit,) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 314 Td (Scikit-learn, and Pandas. Implements TF-IDF vectorization, cosine similarity) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 300.5 Td (recommendations, title search, watchlist management, and interactive media details.) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 399 Td (A Windows-first personal AI desktop assistant inspired by JARVIS featuring real-time Gemini) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 385.5 Td (Live API voice conversations, wake-word and clap detection, planner/executor agent) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 372 Td (orchestration, Playwright browser control, OpenCV screen understanding, Windows desktop) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 358.5 Td (automation, and long-term JSON memory.) Tj ET
+BT /F2 10.2 Tf 0.08 0.10 0.14 rg 52 339 Td (CINEMATCH - Content-Based Movie Recommender) Tj ET
+BT /F1 9 Tf 0.18 0.38 0.80 rg 52 326 Td (Repository: https://github.com/SanketMaurya0408/cinematch-movie-recommender) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 314 Td (A content-based movie recommendation platform built on the TMDB 5000 dataset using Python,) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 300.5 Td (Streamlit, Scikit-learn, Pandas, and Pillow. Implements TF-IDF vectorization, cosine) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 287 Td (similarity match scoring, genre and popularity filtering, concurrent poster caching, and) Tj ET
+BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 273.5 Td (rich movie metadata cards.) Tj ET
 endstream
 endobj
 5 0 obj
@@ -60,10 +62,10 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000251 00000 n 
-0000003772 00000 n 
-0000003842 00000 n 
+0000003978 00000 n 
+0000004048 00000 n 
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-3917
+4123
 %%EOF

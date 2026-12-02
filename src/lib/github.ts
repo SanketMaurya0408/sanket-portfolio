@@ -65,7 +65,7 @@ const VERIFIED_SNAPSHOT: GitHubDashboardData = {
     },
     {
       name: "cinematch-movie-recommender",
-      description: "Movie and TV series recommendation platform using TF-IDF & cosine similarity.",
+      description: "Content-based movie recommendation platform built with Streamlit, TF-IDF & cosine similarity.",
       htmlUrl: "https://github.com/SanketMaurya0408/cinematch-movie-recommender",
       homepage: null,
       language: "HTML",
@@ -76,7 +76,7 @@ const VERIFIED_SNAPSHOT: GitHubDashboardData = {
     },
     {
       name: "friday-ai",
-      description: "Personal AI desktop assistant inspired by JARVIS with voice & local AI workflows.",
+      description: "Personal AI desktop assistant inspired by JARVIS with real-time Gemini voice & automation.",
       htmlUrl: "https://github.com/SanketMaurya0408/friday-ai",
       homepage: null,
       language: "Python",
@@ -111,9 +111,9 @@ const VERIFIED_SNAPSHOT: GitHubDashboardData = {
 // Setting a description on the repo page on GitHub takes priority over these.
 const DESCRIPTION_FALLBACKS: Record<string, string> = {
   "cinematch-movie-recommender":
-    "Movie and TV series recommendation platform using TF-IDF & cosine similarity.",
+    "Content-based movie recommendation platform built with Streamlit, TF-IDF & cosine similarity.",
   "friday-ai":
-    "Personal AI desktop assistant inspired by JARVIS with voice & local AI workflows.",
+    "Personal AI desktop assistant inspired by JARVIS with real-time Gemini voice & automation.",
   "sanket-portfolio":
     "Personal developer portfolio built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.",
 };

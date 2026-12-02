@@ -238,7 +238,7 @@ export function ContactSection() {
                     </span>
                     <div className="min-w-0 flex-1">
                       <p className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
-                        LinkedIn (Placeholder Profile)
+                        LinkedIn
                       </p>
                       <p className="truncate text-sm font-medium text-white">
                         {PROFILE.linkedinDisplay}

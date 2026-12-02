@@ -16,7 +16,7 @@ import {
   Mail,
   MapPin,
 } from "lucide-react";
-import { FEATURED_PROJECTS, PROFILE } from "@/data/portfolio";
+import { EDUCATION, FEATURED_PROJECTS, PROFILE } from "@/data/portfolio";
 import { SpotlightCard } from "@/components/SpotlightCard";
 import { VoiceWave } from "@/components/VoiceWave";
 
@@ -47,7 +47,7 @@ export function HeroSection() {
           >
             <span className="inline-flex items-center gap-2 rounded-full border border-blue-400/25 bg-blue-500/[0.08] px-3 py-1 text-blue-300">
               <span className="h-1.5 w-1.5 rounded-full bg-blue-400" />
-              {PROFILE.title}
+              B.Tech CS (ML) &middot; {EDUCATION.status}
             </span>
             <span className="inline-flex items-center gap-1.5 text-slate-400">
               <MapPin className="h-3.5 w-3.5 text-violet-400" />
@@ -148,7 +148,7 @@ export function HeroSection() {
               href={PROFILE.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              title="LinkedIn Profile (Placeholder URL provided)"
+              title="Connect on LinkedIn"
               className="inline-flex items-center gap-2 transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
             >
               <Linkedin className="h-4 w-4 text-blue-400" />
@@ -192,12 +192,12 @@ export function HeroSection() {
             <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#080b13]">
               <Image
                 src="/images/profile-placeholder.svg"
-                alt="Professional profile image placeholder for Sanket Maurya"
-                width={400}
-                height={440}
+                alt="Sanket Maurya — AI Engineer & Full-Stack Developer"
+                width={480}
+                height={320}
                 priority
                 unoptimized
-                className="mx-auto h-[270px] w-full object-contain transition-transform duration-500 group-hover:scale-[1.015] sm:h-[300px]"
+                className="aspect-[3/2] w-full object-cover transition-transform duration-500 group-hover:scale-[1.015]"
               />
             </div>
 

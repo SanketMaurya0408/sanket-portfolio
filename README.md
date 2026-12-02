@@ -7,7 +7,7 @@ Personal developer portfolio website for **Sanket Maurya** (`AI Engineer & Full-
 ```text
 sanket-portfolio/
 ├── public/
-│   ├── images/             # Profile portrait placeholder (SVG)
+│   ├── images/             # Developer monogram visual (SVG)
 │   ├── projects/           # Project architecture schematics (SVG)
 │   └── resume/             # Downloadable resume PDF
 ├── scripts/
@@ -26,7 +26,7 @@ sanket-portfolio/
 
 ## Key Features
 
-- **Hero & Spotlight Switcher:** Introduces Sanket Maurya with direct actions (`View My Projects`, `Download Resume`, `Contact Me`), GitHub and LinkedIn links, profile placeholder framing, and an interactive project spotlight switcher.
+- **Hero & Spotlight Switcher:** Introduces Sanket Maurya with direct actions (`View My Projects`, `Download Resume`, `Contact Me`), GitHub and LinkedIn links, developer emblem framing, and an interactive project spotlight switcher.
 - **About & Technical Skills:** Presents core CS/ML interests and categorized skills (`Programming`, `AI & Machine Learning`, `Development`, `Tools`) with ARIA-compliant category filter tabs and `Learning` badges where appropriate.
 - **Featured Projects:** Showcases **MR. FRIDAY AI** (`SanketMaurya0408/friday-ai`) and **CINEMATCH** (`SanketMaurya0408/cinematch-movie-recommender`) with architecture schematics and an accessible system-flow modal.
 - **Education & Live GitHub Integration:** Displays B.Tech (CS / ML specialization) at Shobhit University, Meerut alongside live GitHub REST API repository data and recent public activity for `@SanketMaurya0408` with a verified snapshot fallback.

@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     template: `%s | ${PROFILE.name}`,
   },
   description:
-    "Personal developer portfolio of Sanket Maurya, an AI Engineer & Full-Stack Developer from India building intelligent applications, local LLM assistants, ML recommendation systems, and modern web software.",
+    "Personal developer portfolio of Sanket Maurya, an AI Engineer & Full-Stack Developer from India building intelligent applications, Gemini-powered voice assistants, ML recommendation systems, and modern web software.",
   keywords: [
     "Sanket Maurya",
     "AI Engineer",
