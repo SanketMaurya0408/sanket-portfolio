@@ -10,12 +10,12 @@ export function Footer() {
   };
 
   return (
-    <footer className="border-t border-white/[0.08] bg-[#05060a]/95">
+    <footer className="border-t border-white/[0.08] bg-[#060914]/95">
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="flex flex-col justify-between gap-8 md:flex-row md:items-center">
           <div>
             <div className="flex items-center gap-3">
-              <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-blue-400/30 bg-gradient-to-br from-blue-500/20 to-violet-500/20 font-display text-sm font-bold text-white">
+              <span className="flex h-9 w-9 items-center justify-center rounded-xl border border-teal-400/35 bg-gradient-to-br from-teal-500/20 to-indigo-500/20 font-display text-sm font-bold text-white">
                 {PROFILE.initials}
               </span>
               <div>

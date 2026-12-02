@@ -28,8 +28,8 @@ export function SpotlightCard({
 
   const spotlightColor =
     accent === "violet"
-      ? "rgba(139, 92, 246, 0.14)"
-      : "rgba(59, 130, 246, 0.14)";
+      ? "rgba(99, 102, 241, 0.15)"
+      : "rgba(45, 212, 191, 0.13)";
 
   return (
     <div

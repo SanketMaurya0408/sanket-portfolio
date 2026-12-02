@@ -62,8 +62,8 @@ export function ConstellationCanvas() {
           const b = nodes[j];
           const dist = Math.hypot(a.x - b.x, a.y - b.y);
           if (dist < LINK_DISTANCE) {
-            const alpha = (1 - dist / LINK_DISTANCE) * 0.2;
-            ctx.strokeStyle = `rgba(125, 170, 255, ${alpha})`;
+            const alpha = (1 - dist / LINK_DISTANCE) * 0.14;
+            ctx.strokeStyle = `rgba(94, 234, 212, ${alpha})`;
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
             ctx.lineTo(b.x, b.y);
@@ -74,8 +74,8 @@ export function ConstellationCanvas() {
         if (pointer.active) {
           const dist = Math.hypot(a.x - pointer.x, a.y - pointer.y);
           if (dist < POINTER_DISTANCE) {
-            const alpha = (1 - dist / POINTER_DISTANCE) * 0.5;
-            ctx.strokeStyle = `rgba(167, 139, 250, ${alpha})`;
+            const alpha = (1 - dist / POINTER_DISTANCE) * 0.38;
+            ctx.strokeStyle = `rgba(129, 140, 248, ${alpha})`;
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
             ctx.lineTo(pointer.x, pointer.y);
@@ -86,8 +86,8 @@ export function ConstellationCanvas() {
 
       for (const node of nodes) {
         ctx.fillStyle = node.violet
-          ? "rgba(196, 181, 253, 0.75)"
-          : "rgba(147, 197, 253, 0.75)";
+          ? "rgba(165, 180, 252, 0.55)"
+          : "rgba(94, 234, 212, 0.58)";
         ctx.beginPath();
         ctx.arc(node.x, node.y, node.radius, 0, Math.PI * 2);
         ctx.fill();

@@ -17,7 +17,7 @@ export function VoiceWave({ className = "" }: { className?: string }) {
       {BARS.map((bar, index) => (
         <span
           key={index}
-          className="voice-bar h-full w-[2px] rounded-full bg-gradient-to-b from-blue-300 to-violet-400"
+          className="voice-bar h-full w-[2px] rounded-full bg-gradient-to-b from-teal-300 to-indigo-400"
           style={{ animationDelay: bar.delay, animationDuration: bar.duration }}
         />
       ))}

@@ -45,12 +45,12 @@ export function HeroSection() {
             transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
             className="inline-flex flex-wrap items-center gap-3 font-mono text-xs text-slate-300"
           >
-            <span className="inline-flex items-center gap-2 rounded-full border border-blue-400/25 bg-blue-500/[0.08] px-3 py-1 text-blue-300">
-              <span className="h-1.5 w-1.5 rounded-full bg-blue-400" />
+            <span className="inline-flex items-center gap-2 rounded-full border border-teal-400/25 bg-teal-500/[0.08] px-3 py-1 text-teal-300">
+              <span className="h-1.5 w-1.5 rounded-full bg-teal-400" />
               B.Tech CS (ML) &middot; {EDUCATION.status}
             </span>
             <span className="inline-flex items-center gap-1.5 text-slate-400">
-              <MapPin className="h-3.5 w-3.5 text-violet-400" />
+              <MapPin className="h-3.5 w-3.5 text-indigo-400" />
               {PROFILE.location}
             </span>
           </motion.div>
@@ -62,7 +62,7 @@ export function HeroSection() {
             className="mt-6 font-display text-[2.5rem] font-bold leading-[1.06] tracking-[-0.03em] text-white sm:text-5xl lg:text-[4rem]"
           >
             Hi, I&apos;m{" "}
-            <span className="bg-gradient-to-r from-white via-blue-200 to-violet-300 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-white via-teal-200 to-indigo-300 bg-clip-text text-transparent">
               Sanket Maurya.
             </span>
           </motion.h1>
@@ -71,7 +71,7 @@ export function HeroSection() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-3.5 font-display text-lg font-medium tracking-tight text-blue-400 sm:text-2xl"
+            className="mt-3.5 font-display text-lg font-medium tracking-tight text-teal-400 sm:text-2xl"
           >
             {PROFILE.title}
           </motion.p>
@@ -97,7 +97,7 @@ export function HeroSection() {
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.98 }}
               onClick={() => scrollToSection("projects")}
-              className="group inline-flex items-center gap-2 rounded-xl border border-blue-400/35 bg-gradient-to-r from-blue-600 to-violet-600 px-5 py-3 text-sm font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_14px_32px_-12px_rgba(59,130,246,0.58)] transition-all hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+              className="group inline-flex items-center gap-2 rounded-xl border border-teal-400/35 bg-gradient-to-r from-teal-600 to-indigo-600 px-5 py-3 text-sm font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.22),0_14px_32px_-12px_rgba(45,212,191,0.45)] transition-all hover:brightness-110 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
             >
               View My Projects
               <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
@@ -175,7 +175,7 @@ export function HeroSection() {
           {/* Soft colour bloom behind the card */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -inset-6 -z-10 rounded-[2.5rem] bg-gradient-to-br from-blue-500/20 via-transparent to-violet-500/20 blur-2xl"
+            className="pointer-events-none absolute -inset-6 -z-10 rounded-[2.5rem] bg-gradient-to-br from-teal-500/20 via-transparent to-indigo-500/20 blur-2xl"
           />
           <SpotlightCard className="rounded-3xl p-4 sm:p-5">
             <div className="mb-3 flex items-center justify-between gap-3">

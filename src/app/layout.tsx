@@ -27,7 +27,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#07080d",
+  themeColor: "#060914",
   colorScheme: "dark",
 };
 
@@ -83,7 +83,7 @@ export default function RootLayout({
       lang="en"
       className={`${plusJakarta.variable} ${spaceGrotesk.variable} ${jetbrainsMono.variable} dark`}
     >
-      <body className="min-h-screen bg-[#07080d] text-slate-100 antialiased selection:bg-blue-500/35">
+      <body className="min-h-screen bg-[#060914] text-slate-100 antialiased selection:bg-teal-500/30">
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-xl focus:bg-blue-600 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"

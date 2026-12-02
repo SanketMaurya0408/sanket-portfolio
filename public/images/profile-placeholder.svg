@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="480" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1020" />
-      <stop offset="52%" stop-color="#090D18" />
-      <stop offset="100%" stop-color="#130E24" />
+      <stop offset="0%" stop-color="#08121E" />
+      <stop offset="52%" stop-color="#070C1B" />
+      <stop offset="100%" stop-color="#11132B" />
     </linearGradient>
-    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 70) rotate(38) scale(250 180)">
-      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28" />
-      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    <radialGradient id="tealGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(110 70) rotate(38) scale(250 180)">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(380 265) rotate(145) scale(240 175)">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.26" />
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    <radialGradient id="indigoGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(380 265) rotate(145) scale(240 175)">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="ringStroke" x1="130" y1="40" x2="350" y2="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.72" />
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.45" />
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.72" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.52" />
     </linearGradient>
     <linearGradient id="emblemFill" x1="196" y1="92" x2="284" y2="180" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.32" />
-      <stop offset="100%" stop-color="#6D28D9" stop-opacity="0.28" />
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.32" />
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1" />
-    </pattern>
   </defs>
 
   <rect width="480" height="320" fill="url(#bgGrad)" />
-  <rect width="480" height="320" fill="url(#grid)" />
-  <rect width="480" height="320" fill="url(#blueGlow)" />
-  <rect width="480" height="320" fill="url(#violetGlow)" />
+  <rect width="480" height="320" fill="url(#tealGlow)" />
+  <rect width="480" height="320" fill="url(#indigoGlow)" />
+
+  <!-- Subtle topographic elevation contours -->
+  <path d="M-20 210 Q 120 150, 250 215 T 500 185" stroke="#2DD4BF" stroke-opacity="0.14" stroke-width="1" />
+  <path d="M-20 245 Q 130 185, 260 250 T 500 220" stroke="#818CF8" stroke-opacity="0.14" stroke-width="1" />
 
   <!-- Architectural telemetry rings -->
   <circle cx="240" cy="140" r="108" stroke="url(#ringStroke)" stroke-width="1" stroke-dasharray="4 6" />
@@ -37,16 +37,16 @@
   <circle cx="240" cy="140" r="50" fill="url(#emblemFill)" stroke="url(#ringStroke)" stroke-width="1.35" />
 
   <!-- Coordinate crosshairs -->
-  <line x1="240" y1="16" x2="240" y2="42" stroke="#60A5FA" stroke-opacity="0.4" stroke-width="1" />
-  <line x1="240" y1="238" x2="240" y2="256" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1" />
-  <line x1="98" y1="140" x2="124" y2="140" stroke="#60A5FA" stroke-opacity="0.4" stroke-width="1" />
-  <line x1="356" y1="140" x2="382" y2="140" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1" />
+  <line x1="240" y1="16" x2="240" y2="42" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1" />
+  <line x1="240" y1="238" x2="240" y2="256" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1" />
+  <line x1="98" y1="140" x2="124" y2="140" stroke="#2DD4BF" stroke-opacity="0.4" stroke-width="1" />
+  <line x1="356" y1="140" x2="382" y2="140" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1" />
 
   <!-- Orbital nodes -->
-  <circle cx="164" cy="64" r="3.5" fill="#60A5FA" fill-opacity="0.85" />
-  <circle cx="334" cy="88" r="3" fill="#A78BFA" fill-opacity="0.85" />
-  <circle cx="316" cy="216" r="3.5" fill="#60A5FA" fill-opacity="0.7" />
-  <circle cx="144" cy="192" r="2.5" fill="#C4B5FD" fill-opacity="0.75" />
+  <circle cx="164" cy="64" r="3.5" fill="#2DD4BF" fill-opacity="0.85" />
+  <circle cx="334" cy="88" r="3" fill="#818CF8" fill-opacity="0.85" />
+  <circle cx="316" cy="216" r="3.5" fill="#2DD4BF" fill-opacity="0.7" />
+  <circle cx="144" cy="192" r="2.5" fill="#A5B4FC" fill-opacity="0.75" />
 
   <!-- Center SM monogram -->
   <text
@@ -54,7 +54,7 @@
     y="151"
     text-anchor="middle"
     fill="#F8FAFC"
-    fill-opacity="0.95"
+    fill-opacity="0.96"
     font-family="ui-sans-serif, system-ui, sans-serif"
     font-size="32"
     font-weight="700"
@@ -62,8 +62,8 @@
   >SM</text>
 
   <!-- Identity badge pill -->
-  <rect x="114" y="264" width="252" height="30" rx="15" fill="#070910" fill-opacity="0.82" stroke="#FFFFFF" stroke-opacity="0.14" />
-  <circle cx="133" cy="279" r="3" fill="#60A5FA" />
+  <rect x="114" y="264" width="252" height="30" rx="15" fill="#060914" fill-opacity="0.84" stroke="#FFFFFF" stroke-opacity="0.14" />
+  <circle cx="131" cy="279" r="3" fill="#2DD4BF" />
   <text
     x="246"
     y="283"
