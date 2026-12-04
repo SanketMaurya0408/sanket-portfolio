@@ -55,3 +55,7 @@ Open `http://localhost:3000`.
 - `NEXT_PUBLIC_SITE_URL`: Canonical base URL for SEO metadata, `robots.txt`, `sitemap.xml`, and JSON-LD (defaults to `VERCEL_PROJECT_PRODUCTION_URL` in Vercel production, `VERCEL_URL`, or `http://localhost:3000`).
 - `GITHUB_TOKEN`: Optional read-only GitHub personal access token to increase GitHub REST API rate limits on shared serverless IPs.
 - `RESEND_API_KEY` & `CONTACT_FROM_EMAIL`: Enable direct email delivery from `POST /api/contact`. Without `RESEND_API_KEY`, the form validates inputs and provides `mailto:` and clipboard copy actions without simulating delivery.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
