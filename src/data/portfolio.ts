@@ -50,7 +50,7 @@ export const PROFILE = {
   heroHeading: "Hi, I'm Sanket Maurya.",
   heroIntro:
     "I build intelligent applications, AI-powered experiences, and modern software solutions that solve real-world problems.",
-  email: "sanketms1303@gmail.com",
+  email: "sanketms.0408@gmail.com",
   githubUsername: "SanketMaurya0408",
   githubUrl: "https://github.com/SanketMaurya0408",
   linkedinUrl: "https://www.linkedin.com/in/sanket-maurya-9817a8342",

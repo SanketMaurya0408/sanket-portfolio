@@ -49,7 +49,7 @@ function addParagraph(text, maxChars = 92) {
 // Header
 addText("SANKET MAURYA", { font: "F2", size: 20, gap: 20, color: "0.06 0.08 0.12" });
 addText("AI Engineer & Full-Stack Developer  |  India", { font: "F2", size: 11, gap: 15, color: "0.18 0.38 0.80" });
-addText("Email: sanketms1303@gmail.com   |   GitHub: github.com/SanketMaurya0408", {
+addText("Email: sanketms.0408@gmail.com   |   GitHub: github.com/SanketMaurya0408", {
   font: "F1",
   size: 9.5,
   gap: 13,
