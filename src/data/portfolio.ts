@@ -227,6 +227,38 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
     demoUrl: "https://cinematch-movie-recommender-f9tyz3tpwyn9e7urghmapk.streamlit.app/",
     demoPlaceholderLabel: "Streamlit App · Run Locally via Repo",
   },
+  {
+    id: "unknown-ai",
+    title: "UNKNOWN AI",
+    tagline: "Local-First Desktop AI Companion",
+    description:
+      "A local-first Windows desktop AI assistant with a 3D character companion, built as an Electron app with a permission-checked Python agent.",
+    architectureSummary:
+      "Combines a HUD and 3D character stage with multi-provider AI routing across local and cloud models, offline voice and streamed chat, and a desktop agent whose actions are permission-checked. API keys stay out of the renderer, high-risk actions need confirmation, and an emergency-stop hotkey halts the agent.",
+    previewImage: "/projects/unknown-ai.svg",
+    category: "AI Systems & Desktop Apps",
+    accent: "blue",
+    features: [
+      "Multi-provider AI routing (local and cloud models)",
+      "Offline voice and streamed chat",
+      "3D character stage with a mini companion window",
+      "Permission-checked Python desktop agent",
+      "Confirmation required for high-risk actions",
+      "Encrypted API key storage kept out of the UI process",
+      "Emergency-stop hotkey",
+    ],
+    technologies: ["TypeScript", "Electron", "Python", "Node.js"],
+    pipeline: [
+      { label: "Voice & Chat", detail: "Offline voice input and streamed chat in a HUD with a 3D character stage" },
+      { label: "Provider Router", detail: "Routes requests across local and cloud model providers" },
+      { label: "Desktop Agent", detail: "Python agent that runs desktop actions after permission checks" },
+      { label: "Safety Layer", detail: "Confirmation for risky actions, protected key storage, SSRF-guarded fetches, emergency stop" },
+    ],
+    repoUrl: "https://github.com/SanketMaurya0408/Claude-open-source-project",
+    repoLabel: "SanketMaurya0408/Claude-open-source-project",
+    demoUrl: null,
+    demoPlaceholderLabel: "Desktop App · Windows Electron Runtime",
+  },
 ];
 
 export const EDUCATION = {

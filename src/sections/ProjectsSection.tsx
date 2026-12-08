@@ -5,10 +5,8 @@ import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowRight,
-  Bot,
   CheckCircle2,
   ExternalLink,
-  Film,
   Github,
   Layers,
   Lock,
@@ -18,6 +16,7 @@ import { FEATURED_PROJECTS, ProjectItem } from "@/data/portfolio";
 import { Reveal, SectionHeading } from "@/components/MotionPrimitives";
 import { SpotlightCard } from "@/components/SpotlightCard";
 import { useEscapeKey } from "@/hooks/useEscapeKey";
+import { getProjectIcon } from "@/lib/projectIcons";
 
 export function ProjectsSection() {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
@@ -53,16 +52,22 @@ export function ProjectsSection() {
       <SectionHeading
         eyebrow="Featured Projects"
         title="Applied AI & machine learning systems built from scratch."
-        description="Selected repositories highlighting real-time Gemini AI orchestration, desktop and browser automation, and content-based recommendation pipelines."
+        description="Selected repositories covering real-time Gemini voice orchestration, a local-first desktop AI companion with a safety layer, and content-based recommendation pipelines."
       />
 
       <div className="mt-12 grid gap-8 lg:grid-cols-2">
         {FEATURED_PROJECTS.map((project, index) => {
           const isBlue = project.accent === "blue";
-          const Icon = project.id === "mr-friday-ai" ? Bot : Film;
+          const Icon = getProjectIcon(project.id);
+          const isLastOdd =
+            index === FEATURED_PROJECTS.length - 1 && FEATURED_PROJECTS.length % 2 === 1;
 
           return (
-            <Reveal key={project.id} delay={index * 0.08} className="min-w-0">
+            <Reveal
+              key={project.id}
+              delay={index * 0.08}
+              className={`min-w-0 ${isLastOdd ? "lg:col-span-2" : ""}`}
+            >
               <motion.article
                 whileHover={{ y: -4 }}
                 transition={{ duration: 0.22 }}
