@@ -7,10 +7,8 @@ import { AnimatePresence, motion } from "framer-motion";
 import {
   ArrowDown,
   ArrowRight,
-  Bot,
   Download,
   ExternalLink,
-  Film,
   Github,
   Linkedin,
   Mail,
@@ -19,10 +17,12 @@ import {
 import { EDUCATION, FEATURED_PROJECTS, PROFILE } from "@/data/portfolio";
 import { SpotlightCard } from "@/components/SpotlightCard";
 import { VoiceWave } from "@/components/VoiceWave";
+import { getProjectIcon } from "@/lib/projectIcons";
 
 export function HeroSection() {
   const [spotlightIndex, setSpotlightIndex] = useState(0);
   const activeProject = FEATURED_PROJECTS[spotlightIndex];
+  const ActiveProjectIcon = getProjectIcon(activeProject.id);
 
   const scrollToSection = (id: string) => {
     const el = document.getElementById(id);
@@ -244,11 +244,7 @@ export function HeroSection() {
                             : "border-violet-400/30 bg-violet-500/15 text-violet-400"
                         }`}
                       >
-                        {activeProject.id === "mr-friday-ai" ? (
-                          <Bot className="h-3.5 w-3.5" />
-                        ) : (
-                          <Film className="h-3.5 w-3.5" />
-                        )}
+                        <ActiveProjectIcon className="h-3.5 w-3.5" />
                       </span>
                       <p className="truncate font-display text-sm font-semibold text-white">
                         {activeProject.tagline}

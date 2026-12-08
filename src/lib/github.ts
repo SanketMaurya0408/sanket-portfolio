@@ -114,6 +114,8 @@ const DESCRIPTION_FALLBACKS: Record<string, string> = {
     "Content-based movie recommendation platform built with Streamlit, TF-IDF & cosine similarity.",
   "friday-ai":
     "Personal AI desktop assistant inspired by JARVIS with real-time Gemini voice & automation.",
+  "Claude-open-source-project":
+    "Local-first Windows desktop AI assistant with a 3D companion, multi-provider AI routing and a permission-checked desktop agent.",
   "sanket-portfolio":
     "Personal developer portfolio built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.",
 };
