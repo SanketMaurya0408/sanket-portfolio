@@ -1,4 +1,4 @@
-﻿export type SkillStatus = "Core" | "Applied" | "Learning";
+export type SkillStatus = "Core" | "Applied" | "Learning";
 
 export interface SkillItem {
   name: string;

@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { GraduationCap, MapPin } from "lucide-react";
 import { EDUCATION } from "@/data/portfolio";

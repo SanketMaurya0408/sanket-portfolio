@@ -1,4 +1,4 @@
-﻿export interface GitHubProfileSnapshot {
+export interface GitHubProfileSnapshot {
   login: string;
   name: string;
   htmlUrl: string;
