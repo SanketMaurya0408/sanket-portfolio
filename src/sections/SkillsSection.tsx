@@ -1,8 +1,8 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Code2, Cpu, Layers, Wrench } from "lucide-react";
+import { BrainCircuit, Code2, Eye, Layers, Wrench } from "lucide-react";
 import { SKILL_CATEGORIES, SkillCategory } from "@/data/portfolio";
 import { Reveal, SectionHeading } from "@/components/MotionPrimitives";
 import { SpotlightCard } from "@/components/SpotlightCard";
@@ -11,8 +11,9 @@ type FilterValue = "all" | SkillCategory["id"];
 
 const CATEGORY_ICONS: Record<SkillCategory["id"], typeof Code2> = {
   programming: Code2,
-  "ai-ml": Cpu,
-  development: Layers,
+  "ml-data": BrainCircuit,
+  "ai-vision": Eye,
+  frameworks: Layers,
   tools: Wrench,
 };
 
@@ -24,6 +25,10 @@ export function SkillsSection() {
       ? SKILL_CATEGORIES
       : SKILL_CATEGORIES.filter((cat) => cat.id === activeFilter);
 
+  const hasLearningItems = SKILL_CATEGORIES.some((cat) =>
+    cat.items.some((item) => item.status === "Learning")
+  );
+
   return (
     <section
       id="skills"
@@ -32,18 +37,20 @@ export function SkillsSection() {
       <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
         <SectionHeading
           eyebrow="Technical Skills"
-          title="A focused stack across AI, Python, and modern full-stack engineering."
-          description="Only technologies used in projects or actively studied are listed below, with learning areas marked transparently."
+          title="A focused stack across ML, computer vision, and AI application engineering."
+          description="Languages, libraries, APIs, and tools used across recommendation systems, voice-first assistants, and desktop agents."
         />
 
-        <Reveal>
-          <p className="inline-flex items-center gap-2 font-mono text-xs text-slate-400">
-            <span className="rounded-full border border-amber-400/30 bg-amber-500/10 px-2.5 py-0.5 text-[10px] text-amber-300">
-              Learning
-            </span>
-            <span>indicates active exploration</span>
-          </p>
-        </Reveal>
+        {hasLearningItems ? (
+          <Reveal>
+            <p className="inline-flex items-center gap-2 font-mono text-xs text-slate-400">
+              <span className="rounded-full border border-amber-400/30 bg-amber-500/10 px-2.5 py-0.5 text-[10px] text-amber-300">
+                Learning
+              </span>
+              <span>indicates active exploration</span>
+            </p>
+          </Reveal>
+        ) : null}
       </div>
 
       {/* Category Filter Tabs */}
@@ -68,7 +75,7 @@ export function SkillsSection() {
               <motion.span
                 layoutId="skills-tab-pill"
                 transition={{ type: "spring", stiffness: 400, damping: 32 }}
-                className="absolute inset-0 -z-10 rounded-xl border border-white/15 bg-gradient-to-r from-blue-600/30 to-violet-600/30"
+                className="absolute inset-0 -z-10 rounded-xl border border-white/15 bg-gradient-to-r from-teal-500/30 to-indigo-500/30"
               />
             ) : null}
             All Categories
@@ -91,7 +98,7 @@ export function SkillsSection() {
                 <motion.span
                   layoutId="skills-tab-pill"
                   transition={{ type: "spring", stiffness: 400, damping: 32 }}
-                  className="absolute inset-0 -z-10 rounded-xl border border-white/15 bg-gradient-to-r from-blue-600/30 to-violet-600/30"
+                  className="absolute inset-0 -z-10 rounded-xl border border-white/15 bg-gradient-to-r from-teal-500/30 to-indigo-500/30"
                 />
               ) : null}
               {category.title}
@@ -114,6 +121,7 @@ export function SkillsSection() {
           {visibleCategories.map((category, catIdx) => {
             const Icon = CATEGORY_ICONS[category.id];
             const isViolet = catIdx % 2 === 1;
+            const spanFull = activeFilter === "all" && category.id === "tools";
             return (
               <motion.div
                 key={category.id}
@@ -122,7 +130,7 @@ export function SkillsSection() {
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, scale: 0.98 }}
                 transition={{ duration: 0.24 }}
-                className="min-w-0"
+                className={`min-w-0 ${spanFull ? "md:col-span-2" : ""}`}
               >
                 <SpotlightCard
                   accent={isViolet ? "violet" : "blue"}
@@ -132,8 +140,8 @@ export function SkillsSection() {
                     <span
                       className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border ${
                         isViolet
-                          ? "border-violet-400/25 bg-violet-500/10 text-violet-400"
-                          : "border-blue-400/25 bg-blue-500/10 text-blue-400"
+                          ? "border-indigo-400/25 bg-indigo-500/10 text-indigo-300"
+                          : "border-teal-400/25 bg-teal-500/10 text-teal-300"
                       }`}
                     >
                       <Icon className="h-5 w-5" />
@@ -146,7 +154,11 @@ export function SkillsSection() {
                     </div>
                   </div>
 
-                  <div className="mt-5 grid gap-3 sm:grid-cols-2">
+                  <div
+                    className={`mt-5 grid gap-3 ${
+                      spanFull ? "sm:grid-cols-2 lg:grid-cols-3" : "sm:grid-cols-2"
+                    }`}
+                  >
                     {category.items.map((skill) => (
                       <div
                         key={skill.name}

@@ -12,6 +12,7 @@ import {
   Info,
   Linkedin,
   Mail,
+  Phone,
   Send,
 } from "lucide-react";
 import { PROFILE } from "@/data/portfolio";
@@ -70,9 +71,11 @@ export function ContactSection() {
   const [values, setValues] = useState<FormValues>(INITIAL_VALUES);
   const [errors, setErrors] = useState<FormErrors>({});
   const [submission, setSubmission] = useState<SubmissionState>({ status: "idle" });
+  const { copied: copiedPhone, copy: copyPhone } = useClipboard(2000);
   const { copied: copiedEmail, copy: copyEmail } = useClipboard(2000);
   const { copied: copiedMessage, copy: copyMessage } = useClipboard(2000);
 
+  const handleCopyPhone = () => copyPhone(PROFILE.phone);
   const handleCopyEmail = () => copyEmail(PROFILE.email);
   const handleCopyFormattedMessage = (text: string) => copyMessage(text);
 
@@ -161,6 +164,47 @@ export function ContactSection() {
               </p>
 
               <div className="mt-6 space-y-3.5">
+                {/* Phone Card */}
+                <div className="min-w-0 overflow-hidden rounded-2xl border border-white/[0.08] bg-white/[0.02] p-3.5 sm:p-4">
+                  <div className="flex min-w-0 items-center justify-between gap-2">
+                    <div className="flex min-w-0 flex-1 items-center gap-3">
+                      <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-teal-400/30 bg-teal-500/10 text-teal-300">
+                        <Phone className="h-4 w-4" />
+                      </span>
+                      <div className="min-w-0 flex-1">
+                        <p className="font-mono text-[10px] uppercase tracking-wider text-slate-400">
+                          Phone
+                        </p>
+                        <a
+                          href={PROFILE.phoneHref}
+                          className="block truncate text-sm font-medium text-white hover:text-teal-300"
+                        >
+                          {PROFILE.phone}
+                        </a>
+                      </div>
+                    </div>
+
+                    <button
+                      type="button"
+                      onClick={handleCopyPhone}
+                      aria-label="Copy phone number"
+                      className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-white/10 bg-white/[0.04] px-2.5 py-1.5 font-mono text-[11px] text-slate-300 transition-colors hover:border-teal-400/40 hover:text-white"
+                    >
+                      {copiedPhone ? (
+                        <>
+                          <Check className="h-3 w-3 text-emerald-400" />
+                          Copied
+                        </>
+                      ) : (
+                        <>
+                          <Copy className="h-3 w-3" />
+                          Copy
+                        </>
+                      )}
+                    </button>
+                  </div>
+                </div>
+
                 {/* Email Card */}
                 <div className="min-w-0 overflow-hidden rounded-2xl border border-white/[0.08] bg-white/[0.02] p-3.5 sm:p-4">
                   <div className="flex min-w-0 items-center justify-between gap-2">

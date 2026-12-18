@@ -1,4 +1,4 @@
-export interface GitHubProfileSnapshot {
+﻿export interface GitHubProfileSnapshot {
   login: string;
   name: string;
   htmlUrl: string;
@@ -40,49 +40,60 @@ export interface GitHubDashboardData {
 // Used only as fallback when live API requests are offline or rate-limited.
 const VERIFIED_SNAPSHOT: GitHubDashboardData = {
   source: "snapshot",
-  fetchedAt: "2026-12-01T00:00:00Z",
+  fetchedAt: "2026-12-19T00:00:00Z",
   profile: {
     login: "SanketMaurya0408",
     name: "Sanket Maurya",
     htmlUrl: "https://github.com/SanketMaurya0408",
     avatarUrl: "https://avatars.githubusercontent.com/u/145918942?v=4",
-    publicRepos: 4,
+    publicRepos: 5,
     followers: 0,
     following: 1,
     createdAt: "2023-09-24T14:59:14Z",
   },
   repos: [
     {
-      name: "sanket-portfolio",
-      description: "Personal developer portfolio built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.",
-      htmlUrl: "https://github.com/SanketMaurya0408/sanket-portfolio",
+      name: "cinematch-movie-recommender",
+      description: "Content-based movie recommendation system built with TMDB 5000, TF-IDF, cosine similarity & Streamlit.",
+      htmlUrl: "https://github.com/SanketMaurya0408/cinematch-movie-recommender",
+      homepage: "https://cinematch-movie-recommender-f9tyz3tpwyn9e7urghmapk.streamlit.app/",
+      language: "Python",
+      stars: 0,
+      forks: 0,
+      updatedAt: "2026-12-04T21:47:21Z",
+      topics: [],
+    },
+    {
+      name: "Claude-open-source-project",
+      description: "UNKNOWN AI — Local-first AI desktop assistant with Electron, TypeScript, offline voice & FastAPI agent.",
+      htmlUrl: "https://github.com/SanketMaurya0408/Claude-open-source-project",
       homepage: null,
       language: "TypeScript",
       stars: 0,
       forks: 0,
-      updatedAt: "2026-12-01T00:00:00Z",
+      updatedAt: "2026-12-02T20:57:22Z",
       topics: [],
     },
     {
-      name: "cinematch-movie-recommender",
-      description: "Content-based movie recommendation platform built with Streamlit, TF-IDF & cosine similarity.",
-      htmlUrl: "https://github.com/SanketMaurya0408/cinematch-movie-recommender",
-      homepage: null,
-      language: "HTML",
+      name: "sanket-portfolio",
+      description: "Personal developer portfolio built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.",
+      htmlUrl: "https://github.com/SanketMaurya0408/sanket-portfolio",
+      homepage: "https://sanket-verse.vercel.app",
+      language: "TypeScript",
       stars: 0,
       forks: 0,
-      updatedAt: "2026-11-26T06:40:12Z",
+      updatedAt: "2026-12-01T00:08:29Z",
       topics: [],
     },
     {
       name: "friday-ai",
-      description: "Personal AI desktop assistant inspired by JARVIS with real-time Gemini voice & automation.",
+      description: "Voice-first Windows desktop assistant powered by Gemini Live API, Playwright, OpenCV & task queues.",
       htmlUrl: "https://github.com/SanketMaurya0408/friday-ai",
       homepage: null,
       language: "Python",
       stars: 0,
       forks: 0,
-      updatedAt: "2026-04-15T07:48:08Z",
+      updatedAt: "2026-12-09T10:46:38Z",
       topics: [],
     },
     {
@@ -101,8 +112,8 @@ const VERIFIED_SNAPSHOT: GitHubDashboardData = {
     {
       id: "snapshot-push-1",
       type: "PushEvent",
-      repoName: "SanketMaurya0408/cinematch-movie-recommender",
-      createdAt: "2026-11-27T12:59:52Z",
+      repoName: "SanketMaurya0408/friday-ai",
+      createdAt: "2026-12-09T10:46:38Z",
     },
   ],
 };
@@ -111,9 +122,11 @@ const VERIFIED_SNAPSHOT: GitHubDashboardData = {
 // Setting a description on the repo page on GitHub takes priority over these.
 const DESCRIPTION_FALLBACKS: Record<string, string> = {
   "cinematch-movie-recommender":
-    "Content-based movie recommendation platform built with Streamlit, TF-IDF & cosine similarity.",
+    "Content-based movie recommendation system built with TMDB 5000, TF-IDF, cosine similarity & Streamlit.",
+  "Claude-open-source-project":
+    "UNKNOWN AI — Local-first AI desktop assistant with Electron, TypeScript, offline voice & FastAPI agent.",
   "friday-ai":
-    "Personal AI desktop assistant inspired by JARVIS with real-time Gemini voice & automation.",
+    "Voice-first Windows desktop assistant powered by Gemini Live API, Playwright, OpenCV & task queues.",
   "sanket-portfolio":
     "Personal developer portfolio built with Next.js, TypeScript, Tailwind CSS, and Framer Motion.",
 };

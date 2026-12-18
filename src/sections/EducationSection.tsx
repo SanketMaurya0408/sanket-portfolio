@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { GraduationCap, MapPin } from "lucide-react";
 import { EDUCATION } from "@/data/portfolio";
@@ -20,7 +20,7 @@ export function EducationSection() {
         <SpotlightCard className="rounded-3xl p-6 sm:p-9">
           <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-center">
             <div className="flex items-start gap-4 sm:gap-5">
-              <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-blue-400/30 bg-gradient-to-br from-blue-500/15 to-violet-500/15 text-blue-400">
+              <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-teal-400/30 bg-gradient-to-br from-teal-500/15 to-indigo-500/15 text-teal-300">
                 <GraduationCap className="h-7 w-7" />
               </span>
 
@@ -28,16 +28,19 @@ export function EducationSection() {
                 <h3 className="font-display text-2xl font-bold tracking-tight text-white sm:text-3xl">
                   {EDUCATION.degree}
                 </h3>
-                <p className="mt-1.5 text-base font-medium text-blue-400 sm:text-lg">
+                <p className="mt-1.5 text-base font-medium text-teal-300 sm:text-lg">
                   {EDUCATION.field}
                 </p>
-                <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-300">
+                <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-slate-300">
                   <span className="font-medium text-white">{EDUCATION.institution}</span>
-                  <span className="rounded-full border border-blue-400/30 bg-blue-500/10 px-2.5 py-0.5 font-mono text-[11px] text-blue-300">
-                    {EDUCATION.status}
+                  <span className="rounded-full border border-teal-400/30 bg-teal-500/10 px-2.5 py-0.5 font-mono text-[11px] text-teal-200">
+                    Expected Graduation: {EDUCATION.expectedGraduation}
+                  </span>
+                  <span className="rounded-full border border-indigo-400/30 bg-indigo-500/10 px-2.5 py-0.5 font-mono text-[11px] text-indigo-200">
+                    CGPA: {EDUCATION.cgpa}
                   </span>
                   <span className="inline-flex items-center gap-1.5 text-[#99a5bd]">
-                    <MapPin className="h-3.5 w-3.5 text-violet-400" />
+                    <MapPin className="h-3.5 w-3.5 text-indigo-400" />
                     {EDUCATION.location}
                   </span>
                 </div>

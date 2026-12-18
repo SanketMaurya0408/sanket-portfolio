@@ -1,6 +1,6 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, Download, ExternalLink, Github, Linkedin, Mail, MapPin } from "lucide-react";
+import { ArrowLeft, Download, ExternalLink, Github, Globe, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import { ResumePrintButton } from "@/components/ResumePrintButton";
 import {
   ABOUT_NARRATIVE,
@@ -32,7 +32,7 @@ export default function ResumePage() {
           <a
             href={PROFILE.resumeFilePath}
             download="Sanket_Maurya_Resume.pdf"
-            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-violet-600 px-4 py-2 text-xs font-semibold text-white hover:brightness-110"
+            className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-teal-600 to-indigo-600 px-4 py-2 text-xs font-semibold text-white hover:brightness-110"
           >
             <Download className="h-3.5 w-3.5" />
             Download PDF
@@ -46,8 +46,8 @@ export default function ResumePage() {
           <h1 className="font-display text-3xl font-bold text-white print:text-slate-900 sm:text-4xl">
             {PROFILE.name}
           </h1>
-          <p className="mt-1 text-base font-medium text-blue-400 print:text-blue-700">
-            {PROFILE.title}
+          <p className="mt-1 text-base font-medium text-teal-300 print:text-blue-700">
+            MACHINE LEARNING STUDENT | AI DEVELOPER
           </p>
 
           <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-xs text-slate-300 print:text-slate-700">
@@ -56,8 +56,15 @@ export default function ResumePage() {
               {PROFILE.location}
             </span>
             <a
+              href={PROFILE.phoneHref}
+              className="inline-flex items-center gap-1.5 hover:text-teal-300"
+            >
+              <Phone className="h-3.5 w-3.5 text-slate-400" />
+              {PROFILE.phone}
+            </a>
+            <a
               href={`mailto:${PROFILE.email}`}
-              className="inline-flex items-center gap-1.5 hover:text-blue-300"
+              className="inline-flex items-center gap-1.5 hover:text-teal-300"
             >
               <Mail className="h-3.5 w-3.5 text-slate-400" />
               {PROFILE.email}
@@ -66,7 +73,7 @@ export default function ResumePage() {
               href={PROFILE.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 hover:text-blue-300"
+              className="inline-flex items-center gap-1.5 hover:text-teal-300"
             >
               <Github className="h-3.5 w-3.5 text-slate-400" />
               github.com/{PROFILE.githubUsername}
@@ -75,18 +82,27 @@ export default function ResumePage() {
               href={PROFILE.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 hover:text-blue-300"
+              className="inline-flex items-center gap-1.5 hover:text-teal-300"
             >
               <Linkedin className="h-3.5 w-3.5 text-slate-400" />
-              {PROFILE.linkedinDisplay}
+              LinkedIn
+            </a>
+            <a
+              href={PROFILE.portfolioUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 hover:text-teal-300"
+            >
+              <Globe className="h-3.5 w-3.5 text-slate-400" />
+              sanket-verse.vercel.app
             </a>
           </div>
         </header>
 
         {/* Summary */}
         <section className="mt-6">
-          <h2 className="font-mono text-xs uppercase tracking-[0.16em] text-blue-400 print:text-blue-700">
-            Profile Summary
+          <h2 className="font-mono text-xs uppercase tracking-[0.16em] text-teal-300 print:text-blue-700">
+            Professional Summary
           </h2>
           <p className="mt-2.5 text-sm leading-relaxed text-slate-300 print:text-slate-700">
             {ABOUT_NARRATIVE[0]} {ABOUT_NARRATIVE[1]}
@@ -95,49 +111,52 @@ export default function ResumePage() {
 
         {/* Education */}
         <section className="mt-8">
-          <h2 className="font-mono text-xs uppercase tracking-[0.16em] text-blue-400 print:text-blue-700">
+          <h2 className="font-mono text-xs uppercase tracking-[0.16em] text-teal-300 print:text-blue-700">
             Education
           </h2>
           <div className="mt-3 rounded-2xl border border-white/[0.08] bg-white/[0.02] p-4 print:border-slate-300 print:bg-slate-50">
-            <p className="font-display text-base font-semibold text-white print:text-slate-900">
-              {EDUCATION.degree} — {EDUCATION.field}
-            </p>
-            <p className="mt-1 text-sm text-slate-300 print:text-slate-700">
-              {EDUCATION.institution} · {EDUCATION.status}
+            <div className="flex flex-wrap items-baseline justify-between gap-2">
+              <p className="font-display text-base font-semibold text-white print:text-slate-900">
+                {EDUCATION.degree}, {EDUCATION.field}
+              </p>
+              <p className="text-sm text-slate-300 print:text-slate-700">
+                {EDUCATION.institution}
+              </p>
+            </div>
+            <p className="mt-1 text-xs text-slate-400 print:text-slate-600">
+              Expected Graduation: {EDUCATION.expectedGraduation} &middot; CGPA: {EDUCATION.cgpa}
             </p>
           </div>
         </section>
 
         {/* Technical Skills */}
         <section className="mt-8">
-          <h2 className="font-mono text-xs uppercase tracking-[0.16em] text-blue-400 print:text-blue-700">
+          <h2 className="font-mono text-xs uppercase tracking-[0.16em] text-teal-300 print:text-blue-700">
             Technical Skills
           </h2>
           <div className="mt-3 grid gap-3 sm:grid-cols-2">
             {SKILL_CATEGORIES.map((category) => (
               <div
                 key={category.id}
-                className="rounded-2xl border border-white/[0.08] bg-white/[0.02] p-4 print:border-slate-300 print:bg-slate-50"
+                className={`rounded-2xl border border-white/[0.08] bg-white/[0.02] p-4 print:border-slate-300 print:bg-slate-50 ${
+                  category.id === "tools" ? "sm:col-span-2" : ""
+                }`}
               >
                 <p className="font-display text-sm font-semibold text-white print:text-slate-900">
                   {category.title}
                 </p>
                 <p className="mt-1.5 text-xs leading-relaxed text-slate-300 print:text-slate-700">
-                  {category.items
-                    .map((item) =>
-                      item.status === "Learning" ? `${item.name} (Learning)` : item.name
-                    )
-                    .join(" · ")}
+                  {category.items.map((item) => item.name).join(" · ")}
                 </p>
               </div>
             ))}
           </div>
         </section>
 
-        {/* Featured Projects */}
+        {/* Selected Projects */}
         <section className="mt-8">
-          <h2 className="font-mono text-xs uppercase tracking-[0.16em] text-blue-400 print:text-blue-700">
-            Featured Projects
+          <h2 className="font-mono text-xs uppercase tracking-[0.16em] text-teal-300 print:text-blue-700">
+            Selected Projects
           </h2>
           <div className="mt-3 space-y-4">
             {FEATURED_PROJECTS.map((project) => (
@@ -147,24 +166,45 @@ export default function ResumePage() {
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <h3 className="font-display text-base font-semibold text-white print:text-slate-900">
-                    {project.title}
+                    {project.title}{" "}
+                    <span className="font-normal text-slate-300 print:text-slate-600">
+                      &mdash; {project.tagline}
+                    </span>
                   </h3>
-                  <a
-                    href={project.repoUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 font-mono text-xs text-blue-400 hover:underline print:text-blue-700"
-                  >
-                    {project.repoLabel}
-                    <ExternalLink className="h-3 w-3 print:hidden" />
-                  </a>
+                  <div className="flex flex-wrap items-center gap-3 font-mono text-xs">
+                    <a
+                      href={project.repoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 text-teal-300 hover:underline print:text-blue-700"
+                    >
+                      GitHub repository
+                      <ExternalLink className="h-3 w-3 print:hidden" />
+                    </a>
+                    {project.demoUrl ? (
+                      <a
+                        href={project.demoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-indigo-300 hover:underline print:text-blue-700"
+                      >
+                        Live demo
+                        <ExternalLink className="h-3 w-3 print:hidden" />
+                      </a>
+                    ) : null}
+                  </div>
                 </div>
-                <p className="mt-1 text-sm text-slate-300 print:text-slate-700">
-                  {project.description} {project.architectureSummary}
+                <p className="mt-1.5 font-mono text-[11px] text-slate-400 print:text-slate-600">
+                  Technologies: {project.technologies.join(", ")}
                 </p>
-                <p className="mt-2 font-mono text-[11px] text-slate-400 print:text-slate-600">
-                  Stack: {project.technologies.join(", ")}
+                <p className="mt-2 text-sm text-slate-300 print:text-slate-700">
+                  {project.description}
                 </p>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-xs leading-relaxed text-slate-300 print:text-slate-700">
+                  {project.highlights.map((bullet) => (
+                    <li key={bullet}>{bullet}</li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>

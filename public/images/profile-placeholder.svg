@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none">
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" fill="none">
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="480" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#08121E" />
@@ -62,8 +62,8 @@
   >SM</text>
 
   <!-- Identity badge pill -->
-  <rect x="114" y="264" width="252" height="30" rx="15" fill="#060914" fill-opacity="0.84" stroke="#FFFFFF" stroke-opacity="0.14" />
-  <circle cx="131" cy="279" r="3" fill="#2DD4BF" />
+  <rect x="102" y="264" width="276" height="30" rx="15" fill="#060914" fill-opacity="0.84" stroke="#FFFFFF" stroke-opacity="0.14" />
+  <circle cx="120" cy="279" r="3" fill="#2DD4BF" />
   <text
     x="246"
     y="283"
@@ -72,5 +72,6 @@
     font-family="ui-monospace, SFMono-Regular, monospace"
     font-size="10.5"
     letter-spacing="1.2"
-  >SANKET MAURYA · AI &amp; FULL-STACK</text>
+  >SANKET MAURYA Â· ML &amp; AI DEVELOPER</text>
 </svg>
+

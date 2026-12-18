@@ -1,11 +1,11 @@
-"use client";
+﻿"use client";
 
 import { motion } from "framer-motion";
 import {
   Brain,
   Cpu,
   Layers,
-  Smartphone,
+  ShieldCheck,
   Terminal,
   Workflow,
 } from "lucide-react";
@@ -19,7 +19,7 @@ const ICON_MAP: Record<InterestItem["icon"], typeof Brain> = {
   layers: Layers,
   terminal: Terminal,
   workflow: Workflow,
-  smartphone: Smartphone,
+  shield: ShieldCheck,
 };
 
 export function AboutSection() {
@@ -31,7 +31,7 @@ export function AboutSection() {
       <SectionHeading
         eyebrow="About Me"
         title="Engineering intelligent software from model to interface."
-        description="Computer science undergraduate focused on turning machine learning models and agentic AI workflows into dependable, human-centered products."
+        description="Computer Science undergraduate focused on recommendation systems, Gemini-powered voice assistants, browser automation, and safe agent workflows."
       />
 
       <div className="mt-12 grid gap-6 lg:grid-cols-12">
@@ -39,8 +39,8 @@ export function AboutSection() {
         <Reveal className="min-w-0 lg:col-span-5">
           <SpotlightCard className="flex h-full flex-col justify-between rounded-3xl p-6 sm:p-8">
             <div>
-              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-blue-400">
-                Engineering Perspective
+              <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-teal-300">
+                Professional Summary
               </p>
               <div className="mt-5 space-y-4 text-sm leading-relaxed text-slate-300 sm:text-[15px]">
                 {ABOUT_NARRATIVE.map((paragraph) => (
@@ -50,7 +50,7 @@ export function AboutSection() {
             </div>
 
             <p className="mt-8 border-t border-white/[0.08] pt-5 font-mono text-xs leading-relaxed text-slate-400">
-              Focused on local-first AI utility, clean software architecture, and practical ML workflows.
+              Focused on reliable ML pipelines, voice-first desktop assistants, and permission-checked agent automation.
             </p>
           </SpotlightCard>
         </Reveal>
@@ -71,8 +71,8 @@ export function AboutSection() {
                       <span
                         className={`mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border ${
                           isViolet
-                            ? "border-violet-400/25 bg-violet-500/10 text-violet-400"
-                            : "border-blue-400/25 bg-blue-500/10 text-blue-400"
+                            ? "border-indigo-400/25 bg-indigo-500/10 text-indigo-300"
+                            : "border-teal-400/25 bg-teal-500/10 text-teal-300"
                         }`}
                       >
                         <Icon className="h-5 w-5" />

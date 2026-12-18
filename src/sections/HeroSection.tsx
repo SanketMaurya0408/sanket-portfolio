@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { useState } from "react";
 import Image from "next/image";
@@ -15,6 +15,7 @@ import {
   Linkedin,
   Mail,
   MapPin,
+  ShieldCheck,
 } from "lucide-react";
 import { EDUCATION, FEATURED_PROJECTS, PROFILE } from "@/data/portfolio";
 import { SpotlightCard } from "@/components/SpotlightCard";
@@ -108,9 +109,9 @@ export function HeroSection() {
               whileTap={{ scale: 0.98 }}
               href={PROFILE.resumeFilePath}
               download="Sanket_Maurya_Resume.pdf"
-              className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.045] px-5 py-3 text-sm font-semibold text-slate-100 transition-colors hover:border-blue-400/40 hover:bg-white/[0.08] focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+              className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.045] px-5 py-3 text-sm font-semibold text-slate-100 transition-colors hover:border-teal-400/40 hover:bg-white/[0.08] focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
             >
-              <Download className="h-4 w-4 text-blue-400" />
+              <Download className="h-4 w-4 text-teal-300" />
               Download Resume
             </motion.a>
 
@@ -119,9 +120,9 @@ export function HeroSection() {
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.98 }}
               onClick={() => scrollToSection("contact")}
-              className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-transparent px-4 py-3 text-sm font-semibold text-slate-300 transition-colors hover:border-violet-400/40 hover:bg-violet-500/10 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-400"
+              className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-transparent px-4 py-3 text-sm font-semibold text-slate-300 transition-colors hover:border-indigo-400/40 hover:bg-indigo-500/10 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
             >
-              <Mail className="h-4 w-4 text-violet-400" />
+              <Mail className="h-4 w-4 text-indigo-300" />
               Contact Me
             </motion.button>
           </motion.div>
@@ -137,7 +138,7 @@ export function HeroSection() {
               href={PROFILE.githubUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+              className="inline-flex items-center gap-2 transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
             >
               <Github className="h-4 w-4 text-slate-200" />
               <span>GitHub</span>
@@ -149,16 +150,16 @@ export function HeroSection() {
               target="_blank"
               rel="noopener noreferrer"
               title="Connect on LinkedIn"
-              className="inline-flex items-center gap-2 transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+              className="inline-flex items-center gap-2 transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
             >
-              <Linkedin className="h-4 w-4 text-blue-400" />
+              <Linkedin className="h-4 w-4 text-teal-300" />
               <span>LinkedIn</span>
               <ExternalLink className="h-3 w-3 opacity-55" />
             </a>
 
             <Link
               href="/resume"
-              className="font-mono text-[11px] text-slate-400 underline decoration-white/20 underline-offset-4 transition-colors hover:text-blue-400"
+              className="font-mono text-[11px] text-slate-400 underline decoration-white/20 underline-offset-4 transition-colors hover:text-teal-300"
             >
               Preview Resume
             </Link>
@@ -184,7 +185,7 @@ export function HeroSection() {
                   <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400/70 motion-reduce:animate-none" />
                   <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-400" />
                 </span>
-                Open to AI &amp; full-stack roles
+                Open to ML &amp; AI roles
               </span>
               <VoiceWave />
             </div>
@@ -192,7 +193,7 @@ export function HeroSection() {
             <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-[#080b13]">
               <Image
                 src="/images/profile-placeholder.svg"
-                alt="Sanket Maurya — AI Engineer & Full-Stack Developer"
+                alt="Sanket Maurya — Machine Learning Student & AI Developer"
                 width={480}
                 height={320}
                 priority
@@ -203,27 +204,25 @@ export function HeroSection() {
 
             {/* Interactive Build Spotlight Switcher */}
             <div className="mt-4 rounded-2xl border border-white/[0.08] bg-[#090c14]/90 p-4">
-              <div className="flex items-center justify-between gap-2">
-                <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-slate-400">
-                  Featured Focus
-                </span>
-                <div className="flex items-center gap-1 rounded-lg border border-white/10 bg-white/[0.03] p-0.5">
-                  {FEATURED_PROJECTS.map((project, idx) => (
-                    <button
-                      key={project.id}
-                      type="button"
-                      aria-pressed={spotlightIndex === idx}
-                      onClick={() => setSpotlightIndex(idx)}
-                      className={`rounded-md px-2.5 py-1 font-mono text-[10px] font-medium transition-colors ${
-                        spotlightIndex === idx
-                          ? "bg-white/12 text-white"
-                          : "text-slate-400 hover:text-slate-200"
-                      }`}
-                    >
-                      {project.title}
-                    </button>
-                  ))}
-                </div>
+              <span className="block font-mono text-[10px] uppercase tracking-[0.18em] text-slate-400">
+                Featured Focus
+              </span>
+              <div className="mt-2 grid grid-cols-3 gap-1 rounded-lg border border-white/10 bg-white/[0.03] p-0.5">
+                {FEATURED_PROJECTS.map((project, idx) => (
+                  <button
+                    key={project.id}
+                    type="button"
+                    aria-pressed={spotlightIndex === idx}
+                    onClick={() => setSpotlightIndex(idx)}
+                    className={`truncate rounded-md px-2 py-1 font-mono text-[10px] font-medium transition-colors ${
+                      spotlightIndex === idx
+                        ? "bg-white/12 text-white"
+                        : "text-slate-400 hover:text-slate-200"
+                    }`}
+                  >
+                    {project.title}
+                  </button>
+                ))}
               </div>
 
               <AnimatePresence mode="wait">
@@ -236,16 +235,20 @@ export function HeroSection() {
                   className="mt-3"
                 >
                   <div className="flex items-center justify-between gap-2">
-                    <div className="flex items-center gap-2 min-w-0">
+                    <div className="flex min-w-0 items-center gap-2">
                       <span
                         className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border ${
-                          activeProject.accent === "blue"
-                            ? "border-blue-400/30 bg-blue-500/15 text-blue-400"
-                            : "border-violet-400/30 bg-violet-500/15 text-violet-400"
+                          activeProject.accent === "violet"
+                            ? "border-violet-400/30 bg-violet-500/15 text-violet-300"
+                            : activeProject.accent === "teal"
+                              ? "border-teal-400/30 bg-teal-500/15 text-teal-300"
+                              : "border-blue-400/30 bg-blue-500/15 text-blue-300"
                         }`}
                       >
                         {activeProject.id === "mr-friday-ai" ? (
                           <Bot className="h-3.5 w-3.5" />
+                        ) : activeProject.id === "unknown-ai" ? (
+                          <ShieldCheck className="h-3.5 w-3.5" />
                         ) : (
                           <Film className="h-3.5 w-3.5" />
                         )}
@@ -259,14 +262,14 @@ export function HeroSection() {
                       type="button"
                       onClick={() => scrollToSection("projects")}
                       aria-label={`Jump to ${activeProject.title}`}
-                      className="inline-flex shrink-0 items-center gap-1 font-mono text-[11px] text-blue-400 transition-colors hover:text-blue-300"
+                      className="inline-flex shrink-0 items-center gap-1 font-mono text-[11px] text-teal-300 transition-colors hover:text-teal-200"
                     >
                       Inspect
                       <ArrowRight className="h-3 w-3" />
                     </button>
                   </div>
 
-                  <p className="mt-2 text-xs leading-relaxed text-slate-400">
+                  <p className="mt-2 line-clamp-2 text-xs leading-relaxed text-slate-400">
                     {activeProject.description}
                   </p>
 
@@ -298,7 +301,7 @@ export function HeroSection() {
           type="button"
           onClick={() => scrollToSection("about")}
           aria-label="Scroll to About section"
-          className="group inline-flex items-center gap-2 rounded-full border border-white/[0.08] bg-white/[0.02] px-4 py-1.5 font-mono text-[11px] text-slate-400 transition-colors hover:border-blue-400/35 hover:text-slate-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400"
+          className="group inline-flex items-center gap-2 rounded-full border border-white/[0.08] bg-white/[0.02] px-4 py-1.5 font-mono text-[11px] text-slate-400 transition-colors hover:border-teal-400/35 hover:text-slate-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-teal-400"
         >
           <span>Scroll to explore</span>
           <ArrowDown className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-y-0.5" />

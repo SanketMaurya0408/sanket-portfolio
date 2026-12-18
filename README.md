@@ -1,6 +1,6 @@
 # Sanket Maurya — Personal Developer Portfolio
 
-Personal developer portfolio website for **Sanket Maurya** (`AI Engineer & Full-Stack Developer`, India), built with Next.js App Router, React, TypeScript, Tailwind CSS v4, and Framer Motion.
+Personal developer portfolio website for **Sanket Maurya** (`Machine Learning Student & AI Developer`, India), built with Next.js App Router, React, TypeScript, Tailwind CSS v4, and Framer Motion.
 
 ## Project Structure
 
@@ -27,9 +27,9 @@ sanket-portfolio/
 ## Key Features
 
 - **Hero & Spotlight Switcher:** Introduces Sanket Maurya with direct actions (`View My Projects`, `Download Resume`, `Contact Me`), GitHub and LinkedIn links, developer emblem framing, and an interactive project spotlight switcher.
-- **About & Technical Skills:** Presents core CS/ML interests and categorized skills (`Programming`, `AI & Machine Learning`, `Development`, `Tools`) with ARIA-compliant category filter tabs and `Learning` badges where appropriate.
-- **Featured Projects:** Showcases **MR. FRIDAY AI** (`SanketMaurya0408/friday-ai`) and **CINEMATCH** (`SanketMaurya0408/cinematch-movie-recommender`) with architecture schematics and an accessible system-flow modal.
-- **Education & Live GitHub Integration:** Displays B.Tech (CS / ML specialization) at Shobhit University, Meerut alongside live GitHub REST API repository data and recent public activity for `@SanketMaurya0408` with a verified snapshot fallback.
+- **About & Technical Skills:** Presents core CS/ML interests and 5 categorized skill groups (`Programming`, `Machine Learning & Data`, `AI & Computer Vision`, `Application Frameworks & Tools`, `Tools`) with ARIA-compliant filter tabs.
+- **Selected Projects:** Showcases **CINEMATCH** (`SanketMaurya0408/cinematch-movie-recommender`, with live Streamlit demo), **MR. FRIDAY AI** (`SanketMaurya0408/friday-ai`), and **UNKNOWN AI** (`SanketMaurya0408/Claude-open-source-project`) with architecture schematics and an accessible system-flow modal.
+- **Education & Live GitHub Integration:** Displays B.Tech (CS — ML specialization, Expected 2027, CGPA: 7) at Shobhit University, Meerut alongside live GitHub REST API repository data and recent public activity for `@SanketMaurya0408` with a verified snapshot fallback.
 - **Validated Contact Flow & Printable Resume:** Client- and server-validated contact endpoint (`/api/contact`) with optional Resend delivery and honest `mailto:`/copy-draft fallback, plus a dedicated `/resume` route and downloadable PDF at `/resume/Sanket_Maurya_Resume.pdf`.
 
 ## Local Development

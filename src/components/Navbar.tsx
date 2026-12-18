@@ -76,7 +76,7 @@ export function Navbar() {
                 {PROFILE.name}
               </span>
               <span className="hidden font-mono text-[10px] tracking-wide text-slate-400 sm:block">
-                AI &amp; Full-Stack
+                ML &amp; AI Developer
               </span>
             </div>
           </Link>

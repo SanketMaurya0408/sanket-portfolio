@@ -6,66 +6,145 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R] >>
 endobj
 4 0 obj
-<< /Length 3675 >>
+<< /Length 6615 >>
 stream
-BT /F2 20 Tf 0.06 0.08 0.12 rg 52 752 Td (SANKET MAURYA) Tj ET
-BT /F2 11 Tf 0.18 0.38 0.80 rg 52 732 Td (AI Engineer & Full-Stack Developer  |  India) Tj ET
-BT /F1 9.5 Tf 0.28 0.32 0.38 rg 52 717 Td (Email: sanketms1303@gmail.com   |   GitHub: github.com/SanketMaurya0408) Tj ET
-BT /F1 9.5 Tf 0.28 0.32 0.38 rg 52 704 Td (LinkedIn: linkedin.com/in/sanket-maurya-9817a8342) Tj ET
-BT /F2 10.5 Tf 0.15 0.35 0.78 rg 52 682 Td (PROFILE SUMMARY) Tj ET
-0.82 0.85 0.90 RG 0.6 w 52 677 m 560 677 l S
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 664 Td (Final-year Computer Science student specializing in Machine Learning, focused on building) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 650.5 Td (intelligent applications, AI-powered experiences, and modern full-stack software solutions.) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 637 Td (Core interests span Artificial Intelligence, Machine Learning, Full-Stack Development,) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 623.5 Td (Python Development, Intelligent Automation, and Android Development.) Tj ET
-BT /F2 10.5 Tf 0.15 0.35 0.78 rg 52 602 Td (EDUCATION) Tj ET
-0.82 0.85 0.90 RG 0.6 w 52 597 m 560 597 l S
-BT /F2 10.2 Tf 0.08 0.10 0.14 rg 52 584 Td (Bachelor of Technology \(B.Tech\) - Computer Science / Machine Learning specialization) Tj ET
-BT /F1 9.8 Tf 0.24 0.28 0.34 rg 52 571 Td (Shobhit University, Meerut \(Final year\)) Tj ET
-BT /F2 10.5 Tf 0.15 0.35 0.78 rg 52 549 Td (TECHNICAL SKILLS) Tj ET
-0.82 0.85 0.90 RG 0.6 w 52 544 m 560 544 l S
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 531 Td (Programming: Python, JavaScript, TypeScript, Kotlin \(Learning\)) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 517.5 Td (AI & Machine Learning: Machine Learning, NLP, Scikit-learn, TF-IDF, Cosine Similarity,) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 504 Td (Google Gemini API, OpenCV) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 490.5 Td (Development: React, Next.js, Streamlit, FastAPI, Playwright, Android Development \(Learning\),) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 477 Td (Jetpack Compose \(Learning\)) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 463.5 Td (Tools: Git, GitHub, VS Code, Google Antigravity) Tj ET
-BT /F2 10.5 Tf 0.15 0.35 0.78 rg 52 442 Td (FEATURED PROJECTS) Tj ET
-0.82 0.85 0.90 RG 0.6 w 52 437 m 560 437 l S
-BT /F2 10.2 Tf 0.08 0.10 0.14 rg 52 424 Td (MR. FRIDAY AI - Personal AI Desktop Assistant) Tj ET
-BT /F1 9 Tf 0.18 0.38 0.80 rg 52 411 Td (Repository: https://github.com/SanketMaurya0408/friday-ai) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 399 Td (A Windows-first personal AI desktop assistant inspired by JARVIS featuring real-time Gemini) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 385.5 Td (Live API voice conversations, wake-word and clap detection, planner/executor agent) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 372 Td (orchestration, Playwright browser control, OpenCV screen understanding, Windows desktop) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 358.5 Td (automation, and long-term JSON memory.) Tj ET
-BT /F2 10.2 Tf 0.08 0.10 0.14 rg 52 339 Td (CINEMATCH - Content-Based Movie Recommender) Tj ET
-BT /F1 9 Tf 0.18 0.38 0.80 rg 52 326 Td (Repository: https://github.com/SanketMaurya0408/cinematch-movie-recommender) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 314 Td (A content-based movie recommendation platform built on the TMDB 5000 dataset using Python,) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 300.5 Td (Streamlit, Scikit-learn, Pandas, and Pillow. Implements TF-IDF vectorization, cosine) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 287 Td (similarity match scoring, genre and popularity filtering, concurrent poster caching, and) Tj ET
-BT /F1 9.8 Tf 0.20 0.24 0.30 rg 52 273.5 Td (rich movie metadata cards.) Tj ET
+BT /F2 22.5 Tf 0.08 0.11 0.18 rg 46.0 744.0 Td (SANKET MAURYA) Tj ET
+BT /F2 10.2 Tf 0.14 0.36 0.82 rg 46.0 726.5 Td (MACHINE LEARNING STUDENT  |  AI DEVELOPER) Tj ET
+BT /F1 8.9 Tf 0.27 0.31 0.38 rg 46.0 711.0 Td (India) Tj ET
+BT /F1 8.9 Tf 0.62 0.67 0.75 rg 75.7 711.0 Td (|) Tj ET
+BT /F1 8.9 Tf 0.15 0.36 0.78 rg 86.7 711.0 Td (+91 8528011868) Tj ET
+BT /F1 8.9 Tf 0.62 0.67 0.75 rg 157.3 711.0 Td (|) Tj ET
+BT /F1 8.9 Tf 0.15 0.36 0.78 rg 168.3 711.0 Td (sanketms1303@gmail.com) Tj ET
+BT /F1 8.9 Tf 0.62 0.67 0.75 rg 281.5 711.0 Td (|) Tj ET
+BT /F1 8.9 Tf 0.15 0.36 0.78 rg 292.5 711.0 Td (GitHub) Tj ET
+BT /F1 8.9 Tf 0.62 0.67 0.75 rg 333.1 711.0 Td (|) Tj ET
+BT /F1 8.9 Tf 0.15 0.36 0.78 rg 344.1 711.0 Td (LinkedIn) Tj ET
+BT /F1 8.9 Tf 0.62 0.67 0.75 rg 388.8 711.0 Td (|) Tj ET
+BT /F1 8.9 Tf 0.15 0.36 0.78 rg 399.8 711.0 Td (Portfolio) Tj ET
+0.12 0.16 0.24 RG 1.6 w 46 700.0 m 566 700.0 l S
+BT /F2 9.8 Tf 0.09 0.13 0.20 rg 46.0 678.0 Td (PROFESSIONAL SUMMARY) Tj ET
+0.78 0.82 0.88 RG 0.65 w 46 673.5 m 566 673.5 l S
+BT /F1 9.1 Tf 0.22 0.26 0.33 rg 46.0 660.0 Td (Computer Science student specializing in Machine Learning, with hands-on project work in Python, NLP, recommendation) Tj ET
+BT /F1 9.1 Tf 0.22 0.26 0.33 rg 46.0 647.4 Td (systems and AI-powered applications. Built a TF-IDF and cosine-similarity movie recommender and AI desktop assistants) Tj ET
+BT /F1 9.1 Tf 0.22 0.26 0.33 rg 46.0 634.8 Td (integrating Gemini APIs, browser control and agent workflows.) Tj ET
+BT /F2 9.8 Tf 0.09 0.13 0.20 rg 46.0 610.2 Td (EDUCATION) Tj ET
+0.78 0.82 0.88 RG 0.65 w 46 605.7 m 566 605.7 l S
+BT /F2 9.6 Tf 0.08 0.11 0.18 rg 46.0 592.2 Td (Bachelor of Technology \(B.Tech\), Computer Science \227 Machine) Tj ET
+BT /F1 9.3 Tf 0.18 0.22 0.29 rg 448.8 592.2 Td (Shobhit University, Meerut) Tj ET
+BT /F2 9.6 Tf 0.08 0.11 0.18 rg 46.0 579.4 Td (Learning Specialization) Tj ET
+BT /F1 8.95 Tf 0.30 0.35 0.42 rg 46.0 566.4 Td (Expected Graduation: 2027  |  CGPA: 7) Tj ET
+BT /F2 9.8 Tf 0.09 0.13 0.20 rg 46.0 542.4 Td (TECHNICAL SKILLS) Tj ET
+0.78 0.82 0.88 RG 0.65 w 46 537.9 m 566 537.9 l S
+BT /F2 8.9 Tf 0.10 0.14 0.22 rg 46.0 524.4 Td (Programming) Tj ET
+BT /F1 8.9 Tf 0.22 0.26 0.33 rg 186.0 524.4 Td (Python, JavaScript, TypeScript) Tj ET
+0.90 0.92 0.95 RG 0.45 w 46 514.4 m 566 514.4 l S
+BT /F2 8.9 Tf 0.10 0.14 0.22 rg 46.0 506.9 Td (Machine Learning & Data) Tj ET
+BT /F1 8.9 Tf 0.22 0.26 0.33 rg 186.0 506.9 Td (Machine Learning, NLP, scikit-learn, NumPy, pandas, TF-IDF, cosine similarity,) Tj ET
+BT /F1 8.9 Tf 0.22 0.26 0.33 rg 186.0 494.9 Td (recommendation systems) Tj ET
+0.90 0.92 0.95 RG 0.45 w 46 484.9 m 566 484.9 l S
+BT /F2 8.9 Tf 0.10 0.14 0.22 rg 46.0 477.4 Td (AI & Computer Vision) Tj ET
+BT /F1 8.9 Tf 0.22 0.26 0.33 rg 186.0 477.4 Td (Google Gemini API, Gemini Live API, OpenCV) Tj ET
+0.90 0.92 0.95 RG 0.45 w 46 467.4 m 566 467.4 l S
+BT /F2 8.9 Tf 0.10 0.14 0.22 rg 46.0 459.9 Td (Application Frameworks &) Tj ET
+BT /F2 8.9 Tf 0.10 0.14 0.22 rg 46.0 447.9 Td (Tools) Tj ET
+BT /F1 8.9 Tf 0.22 0.26 0.33 rg 186.0 459.9 Td (Streamlit, FastAPI, Node.js, Playwright) Tj ET
+0.90 0.92 0.95 RG 0.45 w 46 437.9 m 566 437.9 l S
+BT /F2 8.9 Tf 0.10 0.14 0.22 rg 46.0 430.4 Td (Tools) Tj ET
+BT /F1 8.9 Tf 0.22 0.26 0.33 rg 186.0 430.4 Td (Git, GitHub, VS Code, Google Antigravity, Claude, Codex) Tj ET
+BT /F2 9.8 Tf 0.09 0.13 0.20 rg 46.0 400.9 Td (SELECTED PROJECTS) Tj ET
+0.78 0.82 0.88 RG 0.65 w 46 396.4 m 566 396.4 l S
+BT /F2 9.6 Tf 0.08 0.11 0.18 rg 46.0 382.9 Td (CINEMATCH \227 ) Tj ET
+BT /F1 9.1 Tf 0.26 0.30 0.38 rg 122.5 382.9 Td (Content-Based Movie Recommendation System) Tj ET
+BT /F2 8.6 Tf 0.14 0.36 0.82 rg 436.2 382.9 Td (GitHub repository) Tj ET
+BT /F1 8.6 Tf 0.55 0.60 0.68 rg 516.5 382.9 Td ( | ) Tj ET
+BT /F2 8.6 Tf 0.14 0.36 0.82 rg 523.5 382.9 Td (Live demo) Tj ET
+BT /F2 8.9 Tf 0.12 0.16 0.24 rg 46.0 370.1 Td (Technologies: ) Tj ET
+BT /F1 8.9 Tf 0.24 0.28 0.35 rg 108.5 370.1 Td (Python, Streamlit, scikit-learn, pandas) Tj ET
+BT /F1 8.95 Tf 0.22 0.26 0.33 rg 46.0 356.6 Td (Built a movie recommender using the TMDB 5000 dataset. Combines genres, keywords, cast and director details into tags,) Tj ET
+BT /F1 8.95 Tf 0.22 0.26 0.33 rg 46.0 344.5 Td (vectorizes them with TF-IDF and ranks similar movies using cosine similarity.) Tj ET
+0.22 0.26 0.33 rg 51 333.0 2.2 2.2 re f
+BT /F1 8.9 Tf 0.22 0.26 0.33 rg 60.0 330.4 Td (Added genre filtering, selectable recommendation counts and movie cards with poster, year and rating details.) Tj ET
+0.22 0.26 0.33 rg 51 321.1 2.2 2.2 re f
+BT /F1 8.9 Tf 0.22 0.26 0.33 rg 60.0 318.5 Td (Separated recommendation logic from the Streamlit interface and added tests for parsing and ranking.) Tj ET
+BT /F2 9.6 Tf 0.08 0.11 0.18 rg 46.0 294.6 Td (MR. FRIDAY AI \227 ) Tj ET
+BT /F1 9.1 Tf 0.26 0.30 0.38 rg 133.0 294.6 Td (Voice-First Windows Desktop Assistant) Tj ET
+BT /F2 8.6 Tf 0.14 0.36 0.82 rg 485.7 294.6 Td (GitHub repository) Tj ET
+BT /F2 8.9 Tf 0.12 0.16 0.24 rg 46.0 281.8 Td (Technologies: ) Tj ET
+BT /F1 8.9 Tf 0.24 0.28 0.35 rg 108.5 281.8 Td (Python, Gemini Live API, Playwright, OpenCV) Tj ET
+BT /F1 8.95 Tf 0.22 0.26 0.33 rg 46.0 268.3 Td (Developed a voice-first desktop assistant with real-time Gemini Live conversations, multi-step task planning, browser) Tj ET
+BT /F1 8.95 Tf 0.22 0.26 0.33 rg 46.0 256.2 Td (control, screen understanding and local JSON memory.) Tj ET
+0.22 0.26 0.33 rg 51 244.7 2.2 2.2 re f
+BT /F1 8.9 Tf 0.22 0.26 0.33 rg 60.0 242.1 Td (Implemented wake/mute handling, task queues and execution recovery; added automated tests and CI workflows.) Tj ET
+BT /F2 9.6 Tf 0.08 0.11 0.18 rg 46.0 218.2 Td (UNKNOWN AI \227 ) Tj ET
+BT /F1 9.1 Tf 0.26 0.30 0.38 rg 126.4 218.2 Td (Local-First AI Desktop Assistant) Tj ET
+BT /F2 8.6 Tf 0.14 0.36 0.82 rg 485.7 218.2 Td (GitHub repository) Tj ET
+BT /F2 8.9 Tf 0.12 0.16 0.24 rg 46.0 205.4 Td (Technologies: ) Tj ET
+BT /F1 8.9 Tf 0.24 0.28 0.35 rg 108.5 205.4 Td (TypeScript, Electron, Node.js, Python, FastAPI) Tj ET
+BT /F1 8.95 Tf 0.22 0.26 0.33 rg 46.0 191.9 Td (Built a desktop AI companion with local and hosted model-provider options, offline voice features and a Python desktop-agent) Tj ET
+BT /F1 8.95 Tf 0.22 0.26 0.33 rg 46.0 179.8 Td (service.) Tj ET
+0.22 0.26 0.33 rg 51 168.3 2.2 2.2 re f
+BT /F1 8.9 Tf 0.22 0.26 0.33 rg 60.0 165.7 Td (Implemented permission checks and explicit confirmation for high-risk actions, with automated checks across core) Tj ET
+BT /F1 8.9 Tf 0.22 0.26 0.33 rg 60.0 153.8 Td (components.) Tj ET
+0.86 0.89 0.93 RG 0.55 w 46 48.0 m 566 48.0 l S
+BT /F1 7.8 Tf 0.42 0.47 0.54 rg 46.0 34.0 Td (SANKET MAURYA  |  MACHINE LEARNING & AI) Tj ET
 endstream
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 6 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [86.7 709.0 146.3 719.9] /Border [0 0 0] /A << /S /URI /URI (tel:+918528011868) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [168.3 709.0 270.5 719.9] /Border [0 0 0] /A << /S /URI /URI (mailto:sanketms1303@gmail.com) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [292.5 709.0 322.1 719.9] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SanketMaurya0408) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [344.1 709.0 377.8 719.9] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/sanket-maurya-9817a8342) >> >>
+endobj
+11 0 obj
+<< /Type /Annot /Subtype /Link /Rect [399.8 709.0 438.0 719.9] /Border [0 0 0] /A << /S /URI /URI (https://sanket-verse.vercel.app) >> >>
+endobj
+12 0 obj
+<< /Type /Annot /Subtype /Link /Rect [436.2 380.9 516.5 391.5] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SanketMaurya0408/cinematch-movie-recommender) >> >>
+endobj
+13 0 obj
+<< /Type /Annot /Subtype /Link /Rect [523.5 380.9 566.0 391.5] /Border [0 0 0] /A << /S /URI /URI (https://cinematch-movie-recommender-f9tyz3tpwyn9e7urghmapk.streamlit.app/) >> >>
+endobj
+14 0 obj
+<< /Type /Annot /Subtype /Link /Rect [485.7 292.6 566.0 303.2] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SanketMaurya0408/friday-ai) >> >>
+endobj
+15 0 obj
+<< /Type /Annot /Subtype /Link /Rect [485.7 216.2 566.0 226.8] /Border [0 0 0] /A << /S /URI /URI (https://github.com/SanketMaurya0408/Claude-open-source-project) >> >>
 endobj
 xref
-0 7
+0 16
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000251 00000 n 
-0000003978 00000 n 
-0000004048 00000 n 
+0000000321 00000 n 
+0000006988 00000 n 
+0000007085 00000 n 
+0000007187 00000 n 
+0000007325 00000 n 
+0000007476 00000 n 
+0000007633 00000 n 
+0000007807 00000 n 
+0000007961 00000 n 
+0000008147 00000 n 
+0000008343 00000 n 
+0000008511 00000 n 
 trailer
-<< /Size 7 /Root 1 0 R >>
+<< /Size 16 /Root 1 0 R >>
 startxref
-4123
+8696
 %%EOF

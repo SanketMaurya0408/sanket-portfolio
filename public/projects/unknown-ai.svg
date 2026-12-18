@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" fill="none">
+  <defs>
+    <linearGradient id="unkBg" x1="0" y1="0" x2="640" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06121C" />
+      <stop offset="100%" stop-color="#0D1428" />
+    </linearGradient>
+    <radialGradient id="unkGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(320 120) scale(250 120)">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="640" height="240" rx="18" fill="url(#unkBg)" />
+  <rect width="640" height="240" rx="18" fill="url(#unkGlow)" />
+  <rect x="24" y="24" width="592" height="192" rx="14" stroke="#FFFFFF" stroke-opacity="0.08" />
+
+  <!-- Stage cards -->
+  <rect x="44" y="84" width="122" height="72" rx="12" fill="#0A1926" stroke="#2DD4BF" stroke-opacity="0.42" />
+  <text x="105" y="114" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">ELECTRON UI</text>
+  <text x="105" y="132" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="9">Offline Voice</text>
+
+  <rect x="196" y="84" width="122" height="72" rx="12" fill="#0D162C" stroke="#6366F1" stroke-opacity="0.48" />
+  <text x="257" y="114" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">MODEL ROUTER</text>
+  <text x="257" y="132" text-anchor="middle" fill="#A5B4FC" font-family="ui-monospace, monospace" font-size="9">Local + Hosted</text>
+
+  <rect x="348" y="84" width="122" height="72" rx="12" fill="#0D1824" stroke="#F59E0B" stroke-opacity="0.45" />
+  <text x="409" y="114" text-anchor="middle" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">SAFETY GATE</text>
+  <text x="409" y="132" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="9">User Confirm</text>
+
+  <rect x="500" y="84" width="96" height="72" rx="12" fill="#0A1628" stroke="#2DD4BF" stroke-opacity="0.38" />
+  <text x="548" y="114" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700">FASTAPI</text>
+  <text x="548" y="132" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace, monospace" font-size="9">Python Agent</text>
+
+  <line x1="166" y1="120" x2="196" y2="120" stroke="#2DD4BF" stroke-opacity="0.55" />
+  <line x1="318" y1="120" x2="348" y2="120" stroke="#818CF8" stroke-opacity="0.55" />
+  <line x1="470" y1="120" x2="500" y2="120" stroke="#FBBF24" stroke-opacity="0.55" />
+</svg>

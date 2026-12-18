@@ -23,6 +23,7 @@ export default async function HomePage() {
     jobTitle: PROFILE.title,
     url: siteUrl,
     email: `mailto:${PROFILE.email}`,
+    telephone: PROFILE.phone,
     address: {
       "@type": "PostalAddress",
       addressCountry: "IN",
