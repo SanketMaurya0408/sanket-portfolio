@@ -115,7 +115,7 @@ y -= 15.5;
 const contactItems = [
   { text: "India", url: null },
   { text: "+91 8528011868", url: "tel:+918528011868" },
-  { text: "sanketms1303@gmail.com", url: "mailto:sanketms1303@gmail.com" },
+  { text: "sanketms.0408@gmail.com", url: "mailto:sanketms.0408@gmail.com" },
   { text: "GitHub", url: "https://github.com/SanketMaurya0408" },
   { text: "LinkedIn", url: "https://www.linkedin.com/in/sanket-maurya-9817a8342" },
   { text: "Portfolio", url: "https://sanket-verse.vercel.app" },
